@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09 05:24:26 UTC",
-  "count": 200,
+  "updated_at": "2026-12-09 21:37:02 UTC",
+  "count": 199,
   "source": "Steam Store specials search",
   "deals": [
     {
@@ -14,7 +14,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "剩余时间",
       "description": "《赛博朋克 2077》是一款开放世界动作冒险 RPG 游戏。故事发生在暗黑未来的夜之城，一座五光十色、危机四伏的超级大都会，权力更迭和无尽的身体改造是这里不变的主题。",
-      "popularity": 923977,
+      "popularity": 924275,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/33086f30470a5f4921c913561a0a5c05b583e292/header_alt_assets_9_schinese.jpg?t=1794474878",
       "genres": [
         "角色扮演"
@@ -58,7 +58,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "剩余时间",
       "description": "《巫师 3：狂猎 — 重制版》为这款广受好评的角色扮演游戏带来了全方位的升级和优化。扮演猎魔人利维亚的杰洛特，在黑暗的奇幻开放世界中踏上追寻养女希里的史诗之旅。",
-      "popularity": 868637,
+      "popularity": 868690,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/595b56d6f2e468777cf038121983f6409291157d/header_schinese.jpg?t=1793900434",
       "genres": [
         "角色扮演"
@@ -102,7 +102,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "10年恐惧相伴。10年的惊吓与刺激体验。10年的残暴献祭与惊险逃脱。 永久困于邪恶的幻境之中，即使死亡也无法逃脱，这是一场需要勇气和智慧的较量，四名意志坚定的逃生者在残忍对局中面对嗜血杀手。选择一方，进入多人非对称竞技游戏世界，获得最佳恐怖游戏体验。",
-      "popularity": 703440,
+      "popularity": 703539,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1796752952",
       "genres": [
         "动作"
@@ -146,7 +146,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 16 日截止",
       "description": "Phasmophobia is a 4 player online co-op psychological horror. Paranormal activity is on the rise and it’s up to you and your team to use all the ghost-hunting equipment at your disposal in order to gather as much evidence as you can.",
-      "popularity": 689480,
+      "popularity": 689524,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/b43d958e243f086ae7c1903d17e30cc9edd0baaa/header_alt_assets_15.jpg?t=1796737201",
       "genres": [
         "动作",
@@ -192,7 +192,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "整周特惠！ 12 月 14 日截止",
       "description": "在《空洞骑士》中打造属于自己的冒险之旅！穿越一个庞大却废弃的属于昆虫与英雄的王国，开启史诗般的冒险旅程。探索幽深的洞穴，与被感染的生物战斗，结识友好又奇异的昆虫，整个游戏都是经典的手绘 2D 风格。",
-      "popularity": 512124,
+      "popularity": 512276,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
       "genres": [
         "动作",
@@ -238,7 +238,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "剩余时间",
       "description": "PAYDAY 2是一款动作类四人合作射击游戏，各位玩家将再次扮演初代PAYDAY帮成员——达拉斯、霍斯顿、沃尔夫以及钱恩斯——并前往华盛顿特区展开一系列惊险刺激的劫案。",
-      "popularity": 447383,
+      "popularity": 447394,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218620/c44949287e8ffa2518f01b5033b8431dd0f984e4/header.jpg?t=1796304878",
       "genres": [
         "动作",
@@ -284,7 +284,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "在广阔的世界中收集神奇的生物“帕鲁”，派他们进行战斗、建造、做农活，工业生产等，这是一款支持多人游戏模式的全新开放世界生存制作游戏。",
-      "popularity": 432011,
+      "popularity": 432040,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/e12f9c86ffb8076f351417579296c3b94c3ee901/header_schinese.jpg?t=1796374668",
       "genres": [
         "动作",
@@ -331,7 +331,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "整周特惠！ 12 月 14 日截止",
       "description": "探索《空洞骑士：丝之歌》中庞大的诅咒王国！在这个由丝线与歌声统治的地下世界中，攀登顶峰的旅途，亦是探索、战斗与生存的考验。",
-      "popularity": 403574,
+      "popularity": 403740,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
       "genres": [
         "动作",
@@ -377,7 +377,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "剩余时间",
       "description": "你能在后末日世界中幸存吗？在这个被感染的“丧尸”遍布之地，你将与其他幸存者展开角逐，争夺有限的资源。你会和陌生人同舟共济吗？还是会为避免被出卖而选择孤身奋战？这就是《DayZ》，这是属于你的故事。",
-      "popularity": 392190,
+      "popularity": 392233,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221100/header.jpg?t=1792059745",
       "genres": [
         "动作",
@@ -413,6 +413,52 @@
       }
     },
     {
+      "appid": 239140,
+      "name": "Dying Light",
+      "discount": 90,
+      "original_price": "¥ 98.00",
+      "final_price": "¥ 9.80",
+      "final_price_num": 9.8,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "特别促销！12 月 17 日截止",
+      "description": "以丧尸横行的末世为背景的开放世界第一人称动作生存游戏。在一个被神秘病毒摧残过后的城市里漫游。收集物资，制作武器并迎战成群的感染者。",
+      "popularity": 383504,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/header_schinese.jpg?t=1793627304",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "categories": [
+        "单人",
+        "多人",
+        "玩家对战",
+        "线上玩家对战",
+        "合作"
+      ],
+      "metacritic_score": 87,
+      "release_date": "2015 年 1 月 26 日",
+      "developers": [
+        "Techland"
+      ],
+      "publishers": [
+        "Techland"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "url": "https://store.steampowered.com/app/239140",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
       "appid": 108600,
       "name": "Project Zomboid",
       "discount": 40,
@@ -423,7 +469,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "周间特惠！12 月 14 日截止",
       "description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite..",
-      "popularity": 382055,
+      "popularity": 382142,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
       "genres": [
         "独立",
@@ -460,6 +506,51 @@
       }
     },
     {
+      "appid": 275850,
+      "name": "No Man's Sky 无人深空",
+      "discount": 60,
+      "original_price": "¥ 175.00",
+      "final_price": "¥ 70.00",
+      "final_price_num": 70.0,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "特别促销！12 月 16 日截止",
+      "description": "《无人深空》是一款打破边界的科幻游戏，通过创新的随机生成技术，打造了一个无尽宇宙供玩家自由探索，玩家可以穿越星际、挖掘未知星球、建立基地并与神秘外星生物共生，每个探险家都将书写属于自己的宇宙传奇。",
+      "popularity": 324792,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/0a96c6929d3dcb8a86916ff91e399df7b67fc2d5/header_schinese.jpg?t=1795617043",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "categories": [
+        "单人",
+        "多人",
+        "玩家对战",
+        "线上玩家对战",
+        "合作"
+      ],
+      "metacritic_score": 61,
+      "release_date": "2016 年 8 月 12 日",
+      "developers": [
+        "Hello Games"
+      ],
+      "publishers": [
+        "Hello Games"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/275850",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
       "appid": 582010,
       "name": "Monster Hunter: World",
       "discount": 74,
@@ -470,7 +561,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "新的生命之地。狩猎, 就是本能! 「Monster Hunter: World」中,玩家可以体验终极的狩猎生活,活用新建构的世界中各种各样的地形与生态环境享受狩猎的惊喜与兴奋。",
-      "popularity": 324063,
+      "popularity": 324095,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg?t=1791439347",
       "genres": [
         "动作"
@@ -514,7 +605,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "UNDERTALE! The RPG game where you don't have to destroy anyone.",
-      "popularity": 315562,
+      "popularity": 315611,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/header.jpg?t=1757349115",
       "genres": [
         "独立",
@@ -559,7 +650,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "《深岩银河》是一款多人合作类第一人称射击游戏，有着了不起的矮人、100% 可破坏的地形、由程序生成的洞穴以及无数的外星怪物。",
-      "popularity": 307759,
+      "popularity": 307781,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/74fb1dd6b457b5dc6b2fe139c24e6dae40b64931/header_alt_assets_31_schinese.jpg?t=1796390924",
       "genres": [
         "动作"
@@ -603,7 +694,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "《7 Days》是一款开放世界游戏，独具特色地融合了第一人称射击、生存恐怖、塔防和角色扮演等多种游戏的特征。快来体验这款具有开创性的终极丧尸生存沙盒角色扮演游戏吧。纳维戈恩在等着你！",
-      "popularity": 282519,
+      "popularity": 282536,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1796335623",
       "genres": [
         "动作",
@@ -651,7 +742,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "体验娱乐业轰动一时的 Grand Theft Auto V 和 Grand Theft Auto 在线模式：现已更新换代，拥有震撼的视觉效果、更快的加载速度、3D 音效及更多内容，另有为 GTA 在线模式玩家提供的独家内容。",
-      "popularity": 244278,
+      "popularity": 244489,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_schinese.jpg?t=1781187782",
       "genres": [
         "动作",
@@ -697,7 +788,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "是一款第一人称开放世界工厂建造游戏，融入探索和战斗等特色元素。玩家可以独自在游戏中展开异星冒险，也可以与好友共同探索外星星球，建造多层工厂，进入传送带天堂！",
-      "popularity": 240295,
+      "popularity": 240312,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
       "genres": [
         "冒险",
@@ -744,8 +835,8 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "《猎杀：对决 1896》是一款硬核高回报的撤离式射击游戏。追踪畸变怪物，在残酷的PvP对抗中生还。深入被历史遗忘的腐化荒泽，夺取悬赏赏金。组队协作，才能求得生存。一无所有葬身荒野，或是满载物资全身而退，都在一念之间。",
-      "popularity": 216889,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594650/1e6f264ef2f81aa8c323cb9deba1cc4764a52488/header_alt_assets_30.jpg?t=1796729300",
+      "popularity": 216924,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/594650/1e6f264ef2f81aa8c323cb9deba1cc4764a52488/header_alt_assets_30.jpg?t=1796824871",
       "genres": [
         "动作"
       ],
@@ -788,7 +879,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "狂野凶猛的大自然，袭来。 时刻都在动态变化的原野。 这是个关于生活在具有两面性的世界中的怪物与人们的故事。 进化的狩猎动作，寻求连续不断的沉浸感，究极的狩猎体验正等待你的到来。",
-      "popularity": 205833,
+      "popularity": 205876,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1796260696",
       "genres": [
         "动作",
@@ -834,7 +925,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "成功逃脱并战胜死亡的快感。 前所未有的生化灾难“浣熊市事件”六年后...... 成为特务的里昂·斯科特·肯尼迪被派去营救被绑架的总统千金。 里昂踏进被“疯狂”支配之地，他的结局会是…… 一场生与死、恐怖与感情瞬间交错的严酷营救剧即将揭开帷幕。 透过直观的操作和最新的画面，以及再构成的故事重生为全新的生存恐怖体验。",
-      "popularity": 197763,
+      "popularity": 197827,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg?t=1772502922",
       "genres": [
         "动作",
@@ -879,7 +970,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "我们将卡牌游戏与Roguelike游戏融为一体，制作出了这款最棒的单机组牌游戏。打造出独一无二的牌组、遇见无数离奇的生物、发现威力强大的遗物、去屠戮这座高塔吧！",
-      "popularity": 195701,
+      "popularity": 195718,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/header.jpg?t=1774015376",
       "genres": [
         "独立",
@@ -924,7 +1015,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "率领第33号远征队踏上消灭绘母的征途，竭尽全力夺下她绘就死亡的画刷。置身这款采用即时机制的回合制角色扮演游戏，探索奇妙世界，感受法兰西19世纪末“美好年代”时期的风采，对抗超乎想象的敌人。",
-      "popularity": 186265,
+      "popularity": 186282,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/b3cb63bf5aa3ffd7790310e4361050c368569314/header_schinese.jpg?t=1794930905",
       "genres": [
         "动作",
@@ -969,7 +1060,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 13 日截止",
       "description": "《Dispatch》是一款超级英雄职场喜剧游戏，其中的故事发展将因你的选择而变化。你将管理一队由不合群的异类英雄所组成的功能失调团队，策略性地派遣不同的英雄到城市中各紧急事故现场处理事故，同时还要平衡办公室政治、人际关系，以及追寻你自己的英雄旅程。",
-      "popularity": 178582,
+      "popularity": 178610,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2592160/header.jpg?t=1796288533",
       "genres": [
         "动作",
@@ -1015,9 +1106,9 @@
       "final_price_num": 10.5,
       "discount_expiration": null,
       "discount_expires_at": null,
-      "discount_deadline_text": "特别促销！12 月 11 日截止",
+      "discount_deadline_text": "剩余时间",
       "description": "走进一个动态的开放世界，体验原汁原味的狩猎之旅，这里的一切都会因你的一举一动而做出反应。追踪猎物、随机应对突发遭遇，可独自探索或与好友同行，成为真正的狩猎大师。",
-      "popularity": 173447,
+      "popularity": 173487,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518790/396fe36f98061c8282ba1023fa14f94fc3f24f22/header_alt_assets_12_schinese.jpg?t=1796731229",
       "genres": [
         "冒险",
@@ -1053,6 +1144,52 @@
       }
     },
     {
+      "appid": 534380,
+      "name": "消逝的光芒2: 重装上阵版",
+      "discount": 90,
+      "original_price": "¥ 198.00",
+      "final_price": "¥ 19.80",
+      "final_price_num": 19.8,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "特别促销！12 月 17 日截止",
+      "description": "人类正在与病毒进行一场注定失败的斗争。在这个末日后丧尸横行的开放世界中，你的跑酷和战斗技能将成为生存的关键。白天，你可以自由穿梭于城市之间，但夜幕降临后，怪物将接管城市的控制权。",
+      "popularity": 167816,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header_schinese.jpg?t=1796660655",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "categories": [
+        "单人",
+        "多人",
+        "合作",
+        "在线合作",
+        "Steam 成就"
+      ],
+      "metacritic_score": null,
+      "release_date": "2022 年 2 月 3 日",
+      "developers": [
+        "Techland"
+      ],
+      "publishers": [
+        "Techland"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/534380",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
       "appid": 883710,
       "name": "Resident Evil 2",
       "discount": 80,
@@ -1063,7 +1200,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "一切都凌驾于玩家的想像之上。 一场生化灾难於1998年9月袭击了浣熊市，从残害幸存者的丧尸地狱中生还吧。 无尽的刺激、引人入胜的故事和无法想像的恐怖正在等候你。 见证系列首屈一指的杰作──《Resident Evil 2》的重生吧。 別被这场惨剧吞噬。",
-      "popularity": 162256,
+      "popularity": 162300,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/header_schinese.jpg?t=1779433152",
       "genres": [
         "动作"
@@ -1107,7 +1244,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "《死亡细胞》是一款融合了Roguelite和银河恶魔城元素的平台动作游戏。你将在游戏中探索一个庞大而不断变化的城堡……当然，前提是你能在这款2D轻度魂系游戏中战胜那些拦路的强敌们。别想着存档了——杀戮、死亡、反省，周而复始。",
-      "popularity": 158042,
+      "popularity": 158055,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg?t=1779086887",
       "genres": [
         "动作",
@@ -1143,6 +1280,52 @@
       }
     },
     {
+      "appid": 1943950,
+      "name": "Escape the Backrooms",
+      "discount": 30,
+      "original_price": "¥ 37.00",
+      "final_price": "¥ 25.90",
+      "final_price_num": 25.9,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "特别促销！12 月 17 日截止",
+      "description": "《逃离后室》是一款支持1至4名玩家联机的恐怖探索游戏。穿越30多个诡异的后室关卡，同时躲避各种异怪和其他危险。尝试逃离，但请谨记：生死难料。",
+      "popularity": 142923,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1943950/f3dac53a5d3e68a4bb67786872b4693260049b26/header.jpg?t=1796376003",
+      "genres": [
+        "动作",
+        "独立"
+      ],
+      "categories": [
+        "单人",
+        "多人",
+        "合作",
+        "在线合作",
+        "Steam 成就"
+      ],
+      "metacritic_score": null,
+      "release_date": "2025 年 10 月 23 日",
+      "developers": [
+        "Fancy Games",
+        "Blackbird Interactive"
+      ],
+      "publishers": [
+        "Secret Mode"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/1943950",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
       "appid": 433340,
       "name": "Slime Rancher",
       "discount": 80,
@@ -1153,7 +1336,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "Slime Rancher是一部关于碧翠丝·乐步的传奇故事。这个年轻又有闯劲的牧场主，在离开地球1000光年的”致远牧星”上开始了身为史莱姆牧场主的新生活。怀揣着勇往直前的信念，还有可靠的真空抢，她踏上了新的征途。在这里，她将重建牧场、积累财富，还要突破隐藏在Q弹史莱姆后的重重冒险。",
-      "popularity": 141420,
+      "popularity": 141445,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/header.jpg?t=1758651509",
       "genres": [
         "动作",
@@ -1190,6 +1373,52 @@
       }
     },
     {
+      "appid": 1092790,
+      "name": "邪恶冥刻",
+      "discount": 75,
+      "original_price": "¥ 88.00",
+      "final_price": "¥ 22.00",
+      "final_price_num": 22.0,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "特别促销！12 月 17 日截止",
+      "description": "《邪恶冥刻Inscryption》是一部墨黑色卡片主题的冒险史诗，融合了Roguelike牌组构建、密室逃脱以及心理恐怖元素，为玩家献上一杯血腥的冰沙奶昔。比玩法更黑暗的，是卡牌上冥刻的内容……",
+      "popularity": 137001,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/header.jpg?t=1777572925",
+      "genres": [
+        "冒险",
+        "独立",
+        "策略"
+      ],
+      "categories": [
+        "单人",
+        "Steam 成就",
+        "Steam 集换式卡牌",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "metacritic_score": 85,
+      "release_date": "2021 年 10 月 19 日",
+      "developers": [
+        "Daniel Mullins Games"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "url": "https://store.steampowered.com/app/1092790",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
       "appid": 1167630,
       "name": "Teardown",
       "discount": 50,
@@ -1200,7 +1429,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "在完全可破坏的模拟体素世界中，筹划完美的盗窃行动。用载具撞穿墙壁，或使用爆炸物开辟属于你自己的捷径。以你能想象到的最具创造力的方式重塑环境，化环境为己用。单人游玩，或与最多12名玩家一起联机游戏。",
-      "popularity": 129832,
+      "popularity": 129865,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/c96bb0c8ede0afc0c350f61c5dacf45720cf438a/header_alt_assets_8.jpg?t=1796734511",
       "genres": [
         "动作",
@@ -1247,7 +1476,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "你一定在各种游戏里有喜欢的女孩，如果你真的和她在一起了呢？",
-      "popularity": 124182,
+      "popularity": 124208,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2527500/header_schinese.jpg?t=1796701425",
       "genres": [
         "冒险",
@@ -1293,7 +1522,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "予生者恐惧。给尸者安魂。 《Resident Evil Requiem》标志着“Resident Evil”系列和生存恐怖游戏步入新纪元。“安魂曲”将会撼动玩家的精神深处。",
-      "popularity": 120063,
+      "popularity": 120120,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
       "genres": [
         "动作",
@@ -1336,9 +1565,9 @@
       "final_price_num": 34.0,
       "discount_expiration": null,
       "discount_expires_at": null,
-      "discount_deadline_text": "特别促销！12 月 11 日截止",
+      "discount_deadline_text": "剩余时间",
       "description": "《极乐迪斯科 - 最终剪辑版（Disco Elysium - The Final Cut）》是一款极具创新性的开放世界RPG。扮演身怀绝技的警探，穿梭在城市街区间，谱写属于自己的篇章。讯问那些让你无法忘却的角色，勘破凶案，或是受贿沉沦。当英雄，还是做败类，由你来定。",
-      "popularity": 120032,
+      "popularity": 120051,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/816ea59d6d8ac525f79a07c3a7afa94eddb3437c/header.jpg?t=1780913406",
       "genres": [
         "角色扮演"
@@ -1382,7 +1611,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "《漫漫长夜》是一款引人深思的探索生存类游戏。在游戏中，玩家需要在地磁灾难之后探索巨大的荒野冰原，他们必须独立思考，找到出路。游戏中没有僵尸，只有你、严寒和大自然中的所有残酷环境。欢迎来到寂静天启。",
-      "popularity": 113897,
+      "popularity": 113924,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/6c82ea1073946b0e83974a0ae6bd9d29d93911f9/header.jpg?t=1792088805",
       "genres": [
         "冒险",
@@ -1429,7 +1658,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "每日特惠！12 月 17 日截止",
       "description": "用 12 号口径霰弹枪玩俄罗斯轮盘。四人进入。一人离开。用你的性命搏一把运气。祝你好运。",
-      "popularity": 113730,
+      "popularity": 113778,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/header_schinese.jpg?t=1783085442",
       "genres": [
         "动作",
@@ -1475,7 +1704,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "每日特惠！12 月 17 日截止",
       "description": "《方舟》采用虚幻引擎 5 重新设计，并融入了下一代电子游戏技术！组建一个部落, 驯养和繁殖数百种恐龙和其他原始生物，探索、制作、建造，并一路进发至食物链的顶端. 快来加入这场新的冒险吧!",
-      "popularity": 111746,
+      "popularity": 111782,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/d934813ca531af0fce69fe36bc972f1c90d1aa19/header.jpg?t=1793226168",
       "genres": [
         "动作",
@@ -1525,7 +1754,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "进入切尔诺贝利异常区域——这是一个广袤的开放世界，特异点、变异体和对手都将成为你的阻碍。探索、搜刮，尽量在残酷而危险的土地上活下去。每次更新它都会不断演化，如今改头换面，正式来到了 2.0 版本。",
-      "popularity": 111513,
+      "popularity": 111537,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/9c8da5440ab033af46b9c7fecfd37166479d2ea6/header.jpg?t=1793009305",
       "genres": [
         "动作",
@@ -1572,7 +1801,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "剩余时间",
       "description": "枪林弹雨，血雨腥风。在这款激烈残酷的动作射击游戏中，你将击杀无数嗜血凶恶的敌人，夺回巢都特提恩。《战锤40K：暗潮》是一款全新多人合作游戏，由曾开发《战锤：末世鼠疫》系列、屡获殊荣的团队——肥鲨（Fatshark）倾力打造，将带给你全新的游戏体验！ 特提恩衰落之际，正名之战打响之时。",
-      "popularity": 111231,
+      "popularity": 111278,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ac845891f8918f8e8aade533c5f26cd5d2e3cdf9/header_alt_assets_22.jpg?t=1796672718",
       "genres": [
         "动作",
@@ -1618,7 +1847,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "在《Resident Evil》系列最新游戏中展开令人毛骨悚然的绝命拚搏。 伊森一家的平静生活因克里斯·雷德菲尔德而又陷入混乱之中，他再次身陷无法逃离的梦魇中。 这款系列第8部主要作品由日益成熟的游戏引擎“RE ENGINE”创造，将带来最新生存“动作”恐怖游戏体验。",
-      "popularity": 110442,
+      "popularity": 110463,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/header.jpg?t=1776927117",
       "genres": [
         "动作"
@@ -1662,7 +1891,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "Red Barrels invites you to experience mind-numbing terror, this time with friends. Whether you go through the trials alone or in teams, if you survive long enough and complete the therapy, Murkoff will happily let you leave… but will you be the same?",
-      "popularity": 107616,
+      "popularity": 107700,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/5db73c4b8d5c7095b112804e20ed08bfb070adfd/header_alt_assets_5.jpg?t=1796657607",
       "genres": [
         "动作",
@@ -1708,7 +1937,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "欢迎来到《SCUM》——一款残酷的开放世界生存游戏。通过深度角色自定义系统，你将亲手决定自己会成为怎样的囚徒。掠夺、制作、狩猎、建造、厮杀，在这座危机四伏的孤岛上拼命求生。每一个选择，都可能改写你的命运。活下去，保持危险，让自己成为“杀不死”的存在。",
-      "popularity": 99540,
+      "popularity": 99551,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/513710/dc41d8c9bad51f61f618419b8e510f0b4617ad42/header_schinese.jpg?t=1794834746",
       "genres": [
         "动作",
@@ -1745,51 +1974,6 @@
       }
     },
     {
-      "appid": 546560,
-      "name": "Half-Life: Alyx",
-      "discount": 75,
-      "original_price": "¥ 208.00",
-      "final_price": "¥ 52.00",
-      "final_price_num": 52.0,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "剩余时间",
-      "description": "Valve 携 VR 大作《半衰期：爱莉克斯》重磅回归《半衰期》系列。 这个战斗故事发生在《半衰期》和《半衰期2》之间，是与邪恶的外星种族联合军之间看似毫无胜算的较量。 扮演爱莉克斯·凡斯，人类存活下去的唯一希望。",
-      "popularity": 94038,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg?t=1790202165",
-      "genres": [
-        "动作",
-        "冒险"
-      ],
-      "categories": [
-        "单人",
-        "Steam 成就",
-        "定位控制器支持",
-        "VR 独占",
-        "支持字幕"
-      ],
-      "metacritic_score": 93,
-      "release_date": "2020 年 3 月 23 日",
-      "developers": [
-        "Valve"
-      ],
-      "publishers": [
-        "Valve"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/546560",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
       "appid": 613100,
       "name": "房产达人",
       "discount": 90,
@@ -1800,7 +1984,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "《房产达人》让你实现单人装修房屋的梦想。 购买、装修和改造被毁坏的房屋，给那些房屋第二次生命并出售它们获得利润！",
-      "popularity": 93093,
+      "popularity": 93101,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/header_schinese.jpg?t=1796328472",
       "genres": [
         "动作",
@@ -1849,7 +2033,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "不管逃到哪里也会被追至绝路。 浣熊市发生突如其来的生物灾害，更为危险的武器被投入到这个逐渐毁灭的城镇中…… 多重的危机，九死一生的惊险动作和重新构建的逃生剧情，一切超乎你的想象。 你能逃离这片绝望吗？ 同时收录另一款逃生游戏《Resident Evil Resistance》。",
-      "popularity": 93041,
+      "popularity": 93052,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/952060/header.jpg?t=1790215956",
       "genres": [
         "动作"
@@ -1893,7 +2077,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "剩余时间",
       "description": "终焉之时已然降临。广受好评的《Vermintide 2》是一款1-4人合作动作游戏，以Warhammer Fantasy宇宙为背景，拥有突破性的近战战斗。在三种不断拓展第一人称合作玩法边界的游戏模式中，击退成群的敌人。",
-      "popularity": 91340,
+      "popularity": 91346,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552500/d82d41d91f84794b7bf44ef4e35df13640a1ef55/header.jpg?t=1796740737",
       "genres": [
         "动作",
@@ -1939,7 +2123,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "于美国南部的一间被废置的农舍，腐烂的墙身渗透着一股恐怖及孤独的氛围。 「7」标志着全新的恐怖求生体验，以及玩家视觉切换为更骇人的「隔离视觉」模式。有赖RE工程部的努力，恐怖的写实感提升至一个全新的境界。让你进入恐怖求生的新世界。",
-      "popularity": 90587,
+      "popularity": 90600,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/header.jpg?t=1778464947",
       "genres": [
         "动作",
@@ -1984,7 +2168,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "《枪火重生》是一款融合了第一人称射击、Roguelite随机要素和RPG策略选择的冒险闯关游戏。玩家在游戏里可以操纵不同能力的英雄组建多种Build玩法，使用随机掉落的武器在随机性关卡中进行冒险挑战。可以单人畅玩，也可以最多四人组队挑战。",
-      "popularity": 88917,
+      "popularity": 88939,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/8cb47665490c2f0e73971c2ea2ba71ae4b8a36a6/header_alt_assets_1_schinese.jpg?t=1796718463",
       "genres": [
         "动作",
@@ -2031,7 +2215,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "浩瀚无垠的宇宙，未知的征程，作为戴森球计划的一名工程师，你将前往陌生的星系，建造戴森球。从一无所有白手起家，采集资源，规划设计生产线，逐步实现全自动化，将你的工厂从一个小作坊，发展成为庞大的跨星系工业帝国。探索未知的星球，发现珍奇，让你的足迹遍布星辰大海。",
-      "popularity": 84329,
+      "popularity": 84334,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1366540/header_schinese.jpg?t=1776523171",
       "genres": [
         "独立",
@@ -2066,6 +2250,54 @@
       }
     },
     {
+      "appid": 359320,
+      "name": "Elite Dangerous",
+      "discount": 75,
+      "original_price": "¥ 76.00",
+      "final_price": "¥ 19.00",
+      "final_price_num": 19.0,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "特别促销！12 月 17 日截止",
+      "description": "在不断变化的银河系中操控专属于您的星舰并开拓自己的航路。掌握战术、挖掘和贸易，或在 1:1 比例的宇宙中冒险，探索未知世界。",
+      "popularity": 83313,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359320/header.jpg?t=1759842966",
+      "genres": [
+        "动作",
+        "冒险",
+        "大型多人在线",
+        "角色扮演",
+        "模拟"
+      ],
+      "categories": [
+        "单人",
+        "多人",
+        "大型多人在线",
+        "合作",
+        "已支持 VR"
+      ],
+      "metacritic_score": 80,
+      "release_date": "2015 年 4 月 2 日",
+      "developers": [
+        "Frontier Developments"
+      ],
+      "publishers": [
+        "Frontier Developments"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/359320",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
       "appid": 1446780,
       "name": "MONSTER HUNTER RISE",
       "discount": 80,
@@ -2076,7 +2308,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "蓬勃跃动的狩猎本能！ 为狩猎掀起全新风潮、无拘无束尽情跃动的动作；可随心所欲四下驰骋的全新原野；以及能带来未知的兴奋与惊喜的全新怪物。 前所未有的狩猎体验正在《MONSTER HUNTER RISE》中等候各位猎人的到来！",
-      "popularity": 82190,
+      "popularity": 82205,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/header.jpg?t=1792548454",
       "genres": [
         "动作"
@@ -2120,7 +2352,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "在未知亚马逊丛林的极端环境中，投身到开放世界的生存模拟游戏中。使用现实生活中的生存技能打造工具、狩猎、战斗、收集资源、搭建临时庇护所或建造堡垒。你可以独自生存，也可以跟朋友组队一同挑战丛林。",
-      "popularity": 82056,
+      "popularity": 82076,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/header_schinese.jpg?t=1783077147",
       "genres": [
         "动作",
@@ -2167,7 +2399,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "在《动物园之星》中打造一个野生动物世界。由《过山车之星》(Planet Coaster) 和《动物园大亨》(Zoo Tycoon) 的开发者团队制作，将为你带来极致的动物园模拟游戏体验。建造精细的动物栖息地、管理动物园，并见识栩栩如生、能够思考且富有感情的动物探索你打造的世界。",
-      "popularity": 81883,
+      "popularity": 81892,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/703080/header.jpg?t=1765896213",
       "genres": [
         "休闲",
@@ -2213,7 +2445,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "能够响应玩家想像且丰富多彩的动作，以及即使是单人游玩也能享受「与他人一起冒险的乐趣」的游戏体验。 借助最新的画面、物理计算及人工智能，精心编织而成的王道幻想世界。这个世界充满着惊喜和现实感。 与旅伴追随者一起，让我们踏入一场独一无二的冒险吧。",
-      "popularity": 79770,
+      "popularity": 79782,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054970/header.jpg?t=1791504871",
       "genres": [
         "动作",
@@ -2258,7 +2490,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "周末特惠！12 月 16 日截止",
       "description": "在核弹爆炸的25年后，你和其他避难所居民进入了核爆之后的美国。加入数百万玩家的行列，在这款规模庞大的开放世界多人冒险游戏中探索、追寻、建设并战胜强敌。",
-      "popularity": 79684,
+      "popularity": 79701,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
       "genres": [
         "角色扮演"
@@ -2302,7 +2534,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "这是一款既可单人玩，也可与多达10名玩家共同探索建造的外星生存开放世界建造游戏。你将收集资源、建设自己的基地、生存并改变荒芜星球的生态系统，让其能供给氧气、提升热量和大气压，打造全新的生物圈，变得适合人类生存。",
-      "popularity": 70938,
+      "popularity": 70971,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284190/0d2d148f49e184539ec68269e903671014c622ee/header_alt_assets_14.jpg?t=1796740334",
       "genres": [
         "冒险"
@@ -2346,7 +2578,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "整周特惠！ 12 月 14 日截止",
       "description": "孤身一人并遭到追击，一个男孩发现自己深深陷入了一个黑暗计划。",
-      "popularity": 70661,
+      "popularity": 70673,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/header.jpg?t=1793958852",
       "genres": [
         "动作",
@@ -2392,8 +2624,8 @@
       "discount_expires_at": null,
       "discount_deadline_text": "剩余时间",
       "description": "在《Dune: Awakening 沙丘：觉醒》中，踏入迄今最具沉浸感的厄拉科斯，开启一场史诗般的开放世界生存冒险。掌握缓速刀刃攻击之道，逃过沙虫追击，制作扑翼机，建造家园，并与好友并肩，或在单人模式中逐步揭开一段电影级剧情。",
-      "popularity": 70009,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/8e7b124510334ac8531d5a3f8bc3b166bc7af861/header_alt_assets_10_schinese.jpg?t=1796130508",
+      "popularity": 70026,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/8e7b124510334ac8531d5a3f8bc3b166bc7af861/header_alt_assets_10_schinese.jpg?t=1796810456",
       "genres": [
         "动作",
         "冒险",
@@ -2439,7 +2671,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "由曾打造《精灵与森林》与《精灵与萤火意志》的获奖工作室 Moon Studios 倾力呈现，《恶意不息》是一款风格独特、直击感官的动作角色扮演游戏。游戏设定于一个精心构建的世界中，带来硬核的类魂战斗体验。支持最多四人合作游玩。",
-      "popularity": 67989,
+      "popularity": 67999,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/331de7e745f43867f0a220339153ac6019822ea4/header.jpg?t=1792498726",
       "genres": [
         "动作",
@@ -2486,7 +2718,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "每日特惠！12 月 17 日截止",
       "description": "根据你的策略，培育猫咪，组建终极喵喵大军，派他们踏上颇具深度和难度的回合制冒险之旅。抽选能力，获得物品，改变影响数代的遗传特性，享受这款类Rogue策略游戏，感受《以撒的结合》与《终结将至》作者的创意和设计。",
-      "popularity": 66493,
+      "popularity": 66518,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/aa8075d11165fef4d4d0d09c156f0da0623b5da1/header.jpg?t=1788661023",
       "genres": [
         "冒险",
@@ -2536,7 +2768,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 16 日截止",
       "description": "Barotrauma是一款2D合作类潜艇模拟游戏，故事发生在太空中，带有生存恐怖和角色扮演元素。驾驶潜艇，发号施令，完成任务，对战怪物，修复漏洞，操作机器，武装待命以及制作物品；同时保持警惕：Barotrauma中的危险不会自行暴露！",
-      "popularity": 63936,
+      "popularity": 63961,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/9067ea378970aabd140aed79f964605d0eda8d7e/header_alt_assets_23_schinese.jpg?t=1796221614",
       "genres": [
         "动作",
@@ -2574,6 +2806,52 @@
       }
     },
     {
+      "appid": 3008130,
+      "name": "《消逝的光芒：困兽》",
+      "discount": 55,
+      "original_price": "¥ 248.00",
+      "final_price": "¥ 111.60",
+      "final_price_num": 111.6,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "特别促销！12 月 17 日截止",
+      "description": "你是凯尔·克兰，遭受了多年的实验，被改造成了半人半野兽的怪物。在开放世界和动作生存恐怖相结合的独特游戏体验里，追杀把你变成这个样子的罪魁祸首。",
+      "popularity": 62495,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/af3caddea4ca2bee4491e43613735aa9ee79666b/header_schinese.jpg?t=1794831213",
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "categories": [
+        "单人",
+        "多人",
+        "合作",
+        "在线合作",
+        "Steam 成就"
+      ],
+      "metacritic_score": null,
+      "release_date": "2025 年 9 月 18 日",
+      "developers": [
+        "Techland"
+      ],
+      "publishers": [
+        "Techland"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/3008130",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
       "appid": 1659040,
       "name": "HITMAN World of Assassination",
       "discount": 90,
@@ -2584,7 +2862,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 15 日截止",
       "description": "欢迎来到终极暗杀世界。《HITMAN暗杀世界》汇集了《HITMAN》、《HITMAN 2》和《HITMAN 3》的精华内容，包括主要战役、契约模式、升级契约、行踪不定的目标街机模式以及由roguelike类型启发而来的HITMAN：Freelancer游戏模式。",
-      "popularity": 61920,
+      "popularity": 61943,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659040/a5296d01885f78286a5dea976a039f4b3bc45cf9/header_alt_assets_16.jpg?t=1796219082",
       "genres": [
         "动作",
@@ -2629,7 +2907,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "《Blasphemous》是一款重视技术性砍杀战斗的暴力动作平台游戏，故事背景设定在一个梦魇般的世界：Cvstodia。探索、升级您的技能，并残酷地处决成群来袭的敌人，以继续追寻打破永世天罚的方法。",
-      "popularity": 56201,
+      "popularity": 56214,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774361/header_schinese.jpg?t=1780479368",
       "genres": [
         "动作",
@@ -2675,7 +2953,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "从地狱的深渊，与你的朋友们一起被链锁攀登穿过多样的世界。无论是单打独斗还是合作，努力到达顶峰，并发现那里等待着你的是什么...",
-      "popularity": 55975,
+      "popularity": 55988,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/9989d3793429ffa481cc3228bb66d65565b9ce2b/header.jpg?t=1793107565",
       "genres": [
         "冒险",
@@ -2713,6 +2991,51 @@
       }
     },
     {
+      "appid": 1451940,
+      "name": "主播女孩重度依赖",
+      "discount": 66,
+      "original_price": "¥ 54.00",
+      "final_price": "¥ 18.36",
+      "final_price_num": 18.36,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "特别促销！12 月 17 日截止",
+      "description": "《主播女孩重度依赖/NEEDY GIRL OVERDOSE》是一款描绘网络天使（直播主）日常生活的多结局ADV。",
+      "popularity": 55544,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1451940/header_schinese.jpg?t=1762834234",
+      "genres": [
+        "冒险",
+        "独立"
+      ],
+      "categories": [
+        "单人",
+        "Steam 成就",
+        "家庭共享"
+      ],
+      "metacritic_score": null,
+      "release_date": "2022 年 1 月 21 日",
+      "developers": [
+        "WSS playground",
+        "xemono"
+      ],
+      "publishers": [
+        "WSS playground",
+        "Alliance Arts"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/1451940",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
       "appid": 870780,
       "name": "控制 - 终极合辑 / Control Ultimate Edition",
       "discount": 85,
@@ -2723,7 +3046,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "《CONTROL》赢得超过80项大奖，游戏画面如同精彩的视觉盛宴，踏上节奏紧张刺激的第三人称动作冒险旅程，让你每一秒都无法松懈。",
-      "popularity": 53685,
+      "popularity": 53708,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/ec621653454cdad232187af4eb79f23c05aceca5/header.jpg?t=1781607969",
       "genres": [
         "动作",
@@ -2768,7 +3091,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "混合了动作和生存恐怖 两大要素，Resident Evil 6 答应广大玩家，成为 2013 年的华丽惊栗体验。",
-      "popularity": 53074,
+      "popularity": 53096,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/header.jpg?t=1768960676",
       "genres": [
         "动作",
@@ -2813,7 +3136,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "系列最新作《Street Fighter 6》将于2023年6月2日发售！ 本作以RE ENGINE开发，并由系列前所未有的大型模式“环球游历”、“斗技战场”以及“格斗中心”构成。新的“Street Fighter”和前所未有的全新体验正在等待着你的到来。",
-      "popularity": 52516,
+      "popularity": 52526,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg?t=1796690763",
       "genres": [
         "动作",
@@ -2858,7 +3181,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "剩余时间",
       "description": "这是一款可供 1 至 8 名玩家畅玩的挖矿类沙盒冒险游戏，你将探索一座充满各种生物、遗物与资源的无穷无尽的洞窟。不断挖掘、建造、战斗、打造、耕作，最终揭晓古代核心的奥秘。",
-      "popularity": 52020,
+      "popularity": 52030,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/header_schinese.jpg?t=1796725517",
       "genres": [
         "动作",
@@ -2907,7 +3230,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "这游戏是在2009年推出的Games for Windows - Live version。如果你在Steam上购买Untold Stories Bundle，它将会升级令内容与Resident Evil 5 Gold Edition相同。",
-      "popularity": 50321,
+      "popularity": 50325,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/21690/header.jpg?t=1768960574",
       "genres": [
         "动作",
@@ -2952,7 +3275,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "《渔帆暗涌》是一款有汹涌暗流的单人钓鱼冒险游戏。出售你的渔获，升级船只，并在深海中挖掘出埋藏已久的秘密。探索一个神秘的群岛，最终明白有些事情为什么还是忘掉为妙。",
-      "popularity": 49006,
+      "popularity": 49013,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/header_schinese.jpg?t=1793158823",
       "genres": [
         "冒险",
@@ -2997,7 +3320,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 16 日截止",
       "description": "你是一只流浪的蛞蝓猫，在破碎的生态系统中你既是捕食者又是猎物。拿起你的长矛，勇敢地穿越工业废墟，猎取足够的食物来生存，但要小心——其他更大的生物也有同样的计划……而且蛞蝓猫看起来很美味。",
-      "popularity": 48559,
+      "popularity": 48570,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312520/header_schinese.jpg?t=1793911550",
       "genres": [
         "动作",
@@ -3033,46 +3356,42 @@
       }
     },
     {
-      "appid": 505460,
-      "name": "Foxhole",
-      "discount": 45,
-      "original_price": "¥ 90.00",
-      "final_price": "¥ 49.50",
-      "final_price_num": 49.5,
+      "appid": 3065800,
+      "name": "失落星船：马拉松",
+      "discount": 50,
+      "original_price": "¥ 168.00",
+      "final_price": "¥ 84.00",
+      "final_price_num": 84.0,
       "discount_expiration": null,
       "discount_expires_at": null,
-      "discount_deadline_text": "每日特惠！12 月 14 日截止",
-      "description": "Foxhole 是一个大型多人线上游戏。你将会跟好几百个玩家作伴，在游戏中并肩作战。玩家们就是游戏的一切。 每一个玩家代表一个士兵。 透过策略， 基地建设 ，侦察， 战斗等， 每个士兵的决定都会反映在战场上。",
-      "popularity": 47912,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/505460/3b4805691c442e4bd87a8437ee9e8e486274c29c/header_alt_assets_0.jpg?t=1793798545",
+      "discount_deadline_text": "特别促销！12 月 17 日截止",
+      "description": "一个超越生命与自我的世界。在Bungie的多人科幻射击游戏中，将你的意识下载至生物神经控制外壳。通过组队或单人来战斗、探索，并直面天仓五IV的恐怖威胁。每次疾行都是超越你上一具躯体极限的机会。",
+      "popularity": 47231,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/92573851937e1b2bd3085a1c38ac3a65d72977b5/header_schinese.jpg?t=1796761588",
       "genres": [
-        "动作",
-        "独立",
-        "大型多人在线",
-        "角色扮演",
-        "策略"
+        "动作"
       ],
       "categories": [
         "多人",
-        "大型多人在线",
         "玩家对战",
         "线上玩家对战",
-        "已启用 Valve 反作弊保护"
+        "跨平台多人",
+        "Steam 成就"
       ],
       "metacritic_score": null,
-      "release_date": "2022 年 9 月 28 日",
+      "release_date": "2026 年 3 月 5 日",
       "developers": [
-        "Siege Camp"
+        "Bungie"
       ],
       "publishers": [
-        "Siege Camp"
+        "Bungie"
       ],
       "platforms": {
         "windows": true,
         "mac": false,
         "linux": false
       },
-      "url": "https://store.steampowered.com/app/505460",
+      "url": "https://store.steampowered.com/app/3065800",
       "top_review": {
         "text": "暂无热门评论",
         "voted_up": null,
@@ -3091,7 +3410,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "在黑暗笼罩的亮瀑镇，推动艾伦韦克濒临的理智进行战斗，解开其中的疑团并拯救他的爱人。",
-      "popularity": 47106,
+      "popularity": 47110,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/9c1728f937c2a7e632b447b02e442f6a5d88515c/header.jpg?t=1769717716",
       "genres": [
         "动作",
@@ -3126,50 +3445,6 @@
       }
     },
     {
-      "appid": 3065800,
-      "name": "失落星船：马拉松",
-      "discount": 50,
-      "original_price": "¥ 168.00",
-      "final_price": "¥ 84.00",
-      "final_price_num": 84.0,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "特别促销！12 月 17 日截止",
-      "description": "一个超越生命与自我的世界。在Bungie的多人科幻射击游戏中，将你的意识下载至生物神经控制外壳。通过组队或单人来战斗、探索，并直面天仓五IV的恐怖威胁。每次疾行都是超越你上一具躯体极限的机会。",
-      "popularity": 47059,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/92573851937e1b2bd3085a1c38ac3a65d72977b5/header_schinese.jpg?t=1796761588",
-      "genres": [
-        "动作"
-      ],
-      "categories": [
-        "多人",
-        "玩家对战",
-        "线上玩家对战",
-        "跨平台多人",
-        "Steam 成就"
-      ],
-      "metacritic_score": null,
-      "release_date": "2026 年 3 月 5 日",
-      "developers": [
-        "Bungie"
-      ],
-      "publishers": [
-        "Bungie"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/3065800",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
       "appid": 493520,
       "name": "GTFO",
       "discount": 75,
@@ -3180,7 +3455,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "《GTFO》是一款极端讲求合作的硬核恐怖射击游戏，能让你前一秒还在提心吊胆，下一秒就激烈开战。唯有靠潜行、策略和团队配合，方可在致命的地下监狱中搏得一线生机。不同心协力，就等着同归于尽吧。",
-      "popularity": 46590,
+      "popularity": 46591,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/493520/header.jpg?t=1773842359",
       "genres": [
         "动作"
@@ -3224,7 +3499,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "剩余时间",
       "description": "Paradox Development Studio 邀请您到精彩刺激且充满变革的 19 世纪打造理想的社会。在 Paradox 史上最受期待的游戏之一《Victoria 3》中，平衡社会上存在的利益冲突，并称霸天下。",
-      "popularity": 46461,
+      "popularity": 46507,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/header.jpg?t=1796311884",
       "genres": [
         "模拟",
@@ -3259,51 +3534,6 @@
       }
     },
     {
-      "appid": 2124490,
-      "name": "SILENT HILL 2",
-      "discount": 72,
-      "original_price": "¥ 298.00",
-      "final_price": "¥ 83.44",
-      "final_price_num": 83.44,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "周末特惠！剩余时间",
-      "description": "收到已过世的妻子玛丽寄来的信，詹姆斯借机来到充满回忆的城镇「寂静岭」。 但是市街却深锁于浓雾之中，变成诡异生物徘徊的鬼城。 和怪物战斗并解谜的同时，在城镇中探索妻子蛛丝马迹的『SILENT HILL 2』重制版作品。",
-      "popularity": 45908,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/header.jpg?t=1744248682",
-      "genres": [
-        "动作",
-        "冒险"
-      ],
-      "categories": [
-        "单人",
-        "Steam 成就",
-        "完全支持控制器",
-        "推荐使用手柄",
-        "DUALSHOCK 控制器支持"
-      ],
-      "metacritic_score": null,
-      "release_date": "2024 年 10 月 7 日",
-      "developers": [
-        "Bloober Team SA"
-      ],
-      "publishers": [
-        "KONAMI"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/2124490",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
       "appid": 1657630,
       "name": "Slime Rancher 2",
       "discount": 45,
@@ -3314,7 +3544,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "碧翠丝·乐步的冒险并未停歇，她穿越史莱姆海来到彩虹岛。这座岛屿充满了古老的谜团，到处遍布着弹嘟嘟的新型史莱姆。人气游戏Slime Rancher的新篇章，由你尽兴徜徉",
-      "popularity": 44890,
+      "popularity": 44898,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/e0ebd5982e69895132d4ffdf80a1a6048ab53d25/header.jpg?t=1790096620",
       "genres": [
         "动作",
@@ -3352,6 +3582,54 @@
       }
     },
     {
+      "appid": 1129580,
+      "name": "中世纪王朝",
+      "discount": 50,
+      "original_price": "¥ 88.88",
+      "final_price": "¥ 44.44",
+      "final_price_num": 44.44,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "特别促销！12 月 17 日截止",
+      "description": "在残酷的中世纪狩猎、生存、建造和领导： 建立您自己的中世纪王朝，确保其能千秋万代传承不绝，或者奋斗到最后一刻！独自游玩或与朋友组队，享受终极的中世纪体验。",
+      "popularity": 43922,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129580/dd5ac2d3b9195b8283f1b150ac55857c65b227ac/header_schinese.jpg?t=1796381903",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演",
+        "模拟"
+      ],
+      "categories": [
+        "单人",
+        "多人",
+        "合作",
+        "在线合作",
+        "Steam 成就"
+      ],
+      "metacritic_score": 73,
+      "release_date": "2021 年 9 月 23 日",
+      "developers": [
+        "Render Cube"
+      ],
+      "publishers": [
+        "Toplitz Productions"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/1129580",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
       "appid": 881020,
       "name": "Granblue Fantasy: Relink",
       "discount": 35,
@@ -3362,7 +3640,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 15 日截止",
       "description": "可4人联机！实打实的ARPG！ 大量动作风格独特的游戏角色将登场。玩家可操作各自的角色接连发动攻击，4人联合发动“连锁攻击”“奥义连锁”，华丽地击溃敌人吧！ 本作除构思巧妙的对战及个性化的养成系统以外，还有可根据玩家技术设置的辅助功能，即便是新手玩家也可轻松上手！ 和朋友一起组队，体验冒险与对战吧！",
-      "popularity": 41721,
+      "popularity": 41723,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/header.jpg?t=1796263363",
       "genres": [
         "动作",
@@ -3398,6 +3676,51 @@
       }
     },
     {
+      "appid": 3768760,
+      "name": "007 初露锋芒",
+      "discount": 50,
+      "original_price": "¥ 338.00",
+      "final_price": "¥ 169.00",
+      "final_price_num": 169.0,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "特别促销！12 月 16 日截止",
+      "description": "赢得编号。007 初露锋芒 是IO Interactive出品的惊险刺激的间谍动作冒险游戏。跟随年轻、机智但偶尔鲁莽的詹姆斯·邦德的脚步，他是军情六处训练项目中的新兵，一起探索这位世界最著名间谍的起源故事。",
+      "popularity": 41644,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1796125511",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "categories": [
+        "单人",
+        "Steam 成就",
+        "完全支持控制器",
+        "视角舒适度",
+        "自定义音量控制"
+      ],
+      "metacritic_score": 84,
+      "release_date": "2026 年 5 月 26 日",
+      "developers": [
+        "IO Interactive A/S"
+      ],
+      "publishers": [
+        "IO Interactive A/S"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/3768760",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
       "appid": 1244460,
       "name": "侏罗纪世界：进化 2",
       "discount": 75,
@@ -3408,7 +3731,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "《侏罗纪世界：进化 2》是 Frontier 成就非凡的游戏《侏罗纪世界：进化》的续作，备受玩家期待。作为《侏罗纪世界：进化》游戏系列的全新的冒险纪元，本作以 2018 年极富开创性且充满沉浸感的管理模拟架构为基础进行开发。",
-      "popularity": 39980,
+      "popularity": 39983,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244460/header_schinese.jpg?t=1750957701",
       "genres": [
         "模拟",
@@ -3453,7 +3776,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "周间特惠！12 月 14 日截止",
       "description": "The Walking Dead: The Telltale Definitive Series 内含全 4 季游戏、400 Days 和 The Walking Dead:Michonne，共有 23 个不同章节、超过 50 小时的游戏内容。",
-      "popularity": 39200,
+      "popularity": 39220,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/header.jpg?t=1760651835",
       "genres": [
         "冒险"
@@ -3496,7 +3819,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "周间特惠！12 月 17 日截止",
       "description": "大吼咿哈快上马，西部牛仔英姿飒！《遥遥西土》是一款热闹非凡的4人合作射击游戏，你将踏上西行旅途，一路斩妖杀怪、施法念咒、完成任务、领取赏金。召集队友，完成任务，然后趁你还活着（大多数时候）赶紧拿钱走人。",
-      "popularity": 37675,
+      "popularity": 37700,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124540/637b26ee87b2c2e360f84b3ef965c9d3f818127e/header_alt_assets_6_schinese.jpg?t=1796730226",
       "genres": [
         "动作",
@@ -3543,7 +3866,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "《Pragmata》是卡普空推出的一款独特的科幻动作冒险游戏。 玩家将跟随命运多舛的调查队队员“休”和机器人小女孩“戴安娜”，在被失控AI掌管的月球设施内寻找返回地球的方法。",
-      "popularity": 37662,
+      "popularity": 37686,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
       "genres": [
         "动作",
@@ -3588,7 +3911,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "本作是以法庭为舞台的冒险游戏。玩家将扮演律师「成步堂龙一」，为证明委託人的清白而踏上法庭。此精选集收录了作为系列原点的《逆转裁判 復甦的逆转》、《逆转裁判2》和《逆转裁判3》共14话。 ※简繁中文字幕将于发售后以更新包形式追加。",
-      "popularity": 36341,
+      "popularity": 36351,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787480/header.jpg?t=1768866317",
       "genres": [
         "冒险"
@@ -3632,7 +3955,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "以黑暗与危险的公元40000年为背景的角色扮演游戏，立刻开始您的旅程吧。 您将扮演一位胆大包天的行商浪人，某个古老私掠者王朝的后裔。这个王朝支配着自己的商业帝国，在神皇本人的祝福之下。",
-      "popularity": 35606,
+      "popularity": 35628,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/c7b0bd6f233f6c03fa68eee2fd1108a183329230/header.jpg?t=1796743300",
       "genres": [
         "动作",
@@ -3680,7 +4003,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "踏入一个将亚瑟王传说重新诠释的黑暗世界，体验这款第一人称开放世界的角色扮演游戏。探索一个永远沐浴在秋意中的大陆，见证传奇的衰落，并在错综复杂的故事中做出深远的选择。",
-      "popularity": 35102,
+      "popularity": 35112,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466060/5660590ed7a97a0e2dddf20fd7a83379e23b7231/header.jpg?t=1793295003",
       "genres": [
         "动作",
@@ -3727,7 +4050,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "《千恋＊万花》是日本美少女游戏品牌Yuzusoft（柚子社）2016年制作的一款和风恋爱题材作品。本作发售后展现出了势如破竹的高人气，并获得萌系游戏大赏的年度准大奖以及Getchu美少女游戏大赏中获得综合类排名第一的殊荣，在剧本、系统、图像、音乐、影片、角色等多个奖项中也均有斩获。",
-      "popularity": 34210,
+      "popularity": 34208,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144400/header_schinese.jpg?t=1752128014",
       "genres": [
         "冒险",
@@ -3773,7 +4096,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "整周特惠！ 12 月 14 日截止",
       "description": "一款在线合作恐怖游戏，玩家需为“PAH Inc.”平息、削弱并捕获超自然生物。每个关卡都有不同的剧情、独特的怪物以及多种结局。支持单人游玩，也可与最多6位好友组队。游戏包含带有趣味音效的近距离语音聊天功能。",
-      "popularity": 33014,
+      "popularity": 33017,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/967050/24d904ac2a44db150c4155b5a04901c5b01750d8/header.jpg?t=1777775410",
       "genres": [
         "动作",
@@ -3821,8 +4144,8 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "《Wartales》是一款开放世界 RPG 游戏，你将带领一群雇佣兵在浩大的中世纪宇宙中进行探索，寻觅财富。探索世界，招募同伴，领取赏金，揭开先民之墓的秘密！",
-      "popularity": 32815,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/ca04218853307120c2bc39db55a690620e1935c3/header_alt_assets_10_schinese.jpg?t=1794926828",
+      "popularity": 32833,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/3e88a2643205f2f1a380f24e72aec09acb465fea/header_alt_assets_11_schinese.jpg?t=1796825500",
       "genres": [
         "冒险",
         "独立",
@@ -3866,9 +4189,9 @@
       "final_price_num": 40.0,
       "discount_expiration": null,
       "discount_expires_at": null,
-      "discount_deadline_text": "特别促销！12 月 11 日截止",
+      "discount_deadline_text": "剩余时间",
       "description": "走进这款获奖解谜冒险游戏，化身旅人，破除隔阂，令高塔上的民族团结起来。走进这座别样而又迷人的巴别塔，仔细观察、聆听，才能破译古代文字。",
-      "popularity": 32217,
+      "popularity": 32241,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1931770/header_schinese.jpg?t=1774006124",
       "genres": [
         "冒险",
@@ -3903,43 +4226,47 @@
       }
     },
     {
-      "appid": 4019220,
-      "name": "针影裁梦",
-      "discount": 20,
-      "original_price": "¥ 59.00",
-      "final_price": "¥ 47.20",
-      "final_price_num": 47.2,
+      "appid": 1584090,
+      "name": "东方夜雀食堂 - Touhou Mystia's Izakaya",
+      "discount": 48,
+      "original_price": "¥ 38.00",
+      "final_price": "¥ 19.76",
+      "final_price_num": 19.76,
       "discount_expiration": null,
       "discount_expires_at": null,
-      "discount_deadline_text": "剩余时间",
-      "description": "来成为一名制衣师吧！挑选布料、裁出各类布样再将其缝在一起，制成你梦中之裙！这是一款画风温暖的手工类游戏，灵感来源于真正的裙装制作工艺。",
-      "popularity": 31570,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/5e595cd60fb58b5d312be21ba4aa03d4a0131547/header_schinese.jpg?t=1796732691",
+      "discount_deadline_text": "特别促销！12 月 17 日截止",
+      "description": "年轻的夜雀妖怪米斯蒂娅·萝蕾拉有一个梦想，成为最受欢迎的烧烤屋老板娘。她日复一日的努力研究料理，一点一点存钱…突然有一天，某个可怕的客人上门，摧毁了她的梦想，还让她背上巨大的债务…这是一部饱含人情味的幻想乡烧烤屋经营物语。交流群：314720141",
+      "popularity": 30848,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1584090/header_schinese.jpg?t=1788596587",
       "genres": [
         "休闲",
+        "独立",
+        "角色扮演",
         "模拟"
       ],
       "categories": [
         "单人",
         "Steam 成就",
-        "自定义音量控制",
-        "可以仅用鼠标",
-        "无需应对快速反应事件"
+        "完全支持控制器",
+        "Steam 集换式卡牌",
+        "Steam 云"
       ],
       "metacritic_score": null,
-      "release_date": "2026 年 9 月 21 日",
+      "release_date": "2021 年 10 月 1 日",
       "developers": [
-        "Cozy Lives"
+        "二色幽紫蝶",
+        "Re零同人社"
       ],
       "publishers": [
-        "Free Lives"
+        "二色幽紫蝶",
+        "Re零同人社"
       ],
       "platforms": {
         "windows": true,
         "mac": true,
         "linux": false
       },
-      "url": "https://store.steampowered.com/app/4019220",
+      "url": "https://store.steampowered.com/app/1584090",
       "top_review": {
         "text": "暂无热门评论",
         "voted_up": null,
@@ -3958,7 +4285,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "周末特惠！剩余时间",
       "description": "《星河舰队：灭绝》是一款16人合作的第一人称射击游戏，在与虫子全面作战的遥远前线上，集合，拿起你的步枪，尽你的一份力量！加入精英汇集的深空探索部队，准备夺回被阿拉奇虫族威胁的行星！",
-      "popularity": 29940,
+      "popularity": 29957,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/869a9503fbce71bc1bdf9e8d9daddaf968cfbad3/header_alt_assets_5.jpg?t=1796748218",
       "genres": [
         "动作",
@@ -4003,8 +4330,8 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 14 日截止",
       "description": "在由程序生成的无限世界中尽情建造、探索和征服。既可以单人游玩，也可以与朋友一起同乐，建立一个定居点，探索深邃的地下城，与怪物和 Boss 战斗，开采稀有矿石，制作魔法装备，为自己的聚居地招募专家，还有更多乐趣！",
-      "popularity": 25068,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1169040/1ce77f0e46655f87a6888e6b55f075129d8a3019/header_alt_assets_8_schinese.jpg?t=1796725568",
+      "popularity": 25071,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1169040/1ce77f0e46655f87a6888e6b55f075129d8a3019/header_alt_assets_8_schinese.jpg?t=1796831983",
       "genres": [
         "动作",
         "冒险",
@@ -4024,8 +4351,8 @@
         "Fair Games ApS"
       ],
       "publishers": [
-        "Fair Games ApS",
-        "Fireshine Games"
+        "Fireshine Games",
+        "Fair Games ApS"
       ],
       "platforms": {
         "windows": true,
@@ -4051,7 +4378,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 14 日截止",
       "description": "荒漠小镇沙石镇诚挚欢迎新工坊主。你可以在这里使用工具收集资源，建造各种设备，并将你破旧的工坊扩建成美好的家园，在拯救这个濒临灭亡的小镇同时，收获亲情友情甚至是爱情。《沙石镇时光》正式版现已推出，欢迎工坊主造访沙石镇！",
-      "popularity": 24357,
+      "popularity": 24360,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/header_schinese.jpg?t=1796035160",
       "genres": [
         "冒险",
@@ -4100,7 +4427,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "每日特惠！12 月 17 日截止",
       "description": "《节奏地牢》是一款屡获殊荣的硬核地牢探险节奏游戏。你能攻克险象环生的狂舞地牢、斩杀死灵舞者，夺回自己仍在搏动的心脏吗？还是说，你会永生永世沦为节拍的奴隶？玩家将跟随节奏移动，探索随机生成的地牢，伴着 Danny Baranowsky 创作的精彩原声，大战狂舞的骷髅、僵尸、巨龙等强敌！还可以和好友本地合作，组队攻关.",
-      "popularity": 23712,
+      "popularity": 23713,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247080/209f45e068bbd4a2d82db3df807745094598b8e3/header_schinese.jpg?t=1796342161",
       "genres": [
         "动作",
@@ -4129,98 +4456,6 @@
         "linux": true
       },
       "url": "https://store.steampowered.com/app/247080",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
-      "appid": 690830,
-      "name": "基石 Foundation",
-      "discount": 40,
-      "original_price": "¥ 128.00",
-      "final_price": "¥ 76.80",
-      "final_price_num": 76.8,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "剩余时间",
-      "description": "《Foundation》是一款中世纪背景的无网格城市建造游戏，聚焦有机发展、丰碑建设与资源管理，带来悠然自得的休闲体验。",
-      "popularity": 23690,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690830/215fbe0963df14f2b087c6477f2ff269160923fd/header_schinese.jpg?t=1796681991",
-      "genres": [
-        "独立",
-        "模拟",
-        "策略"
-      ],
-      "categories": [
-        "单人",
-        "Steam 成就",
-        "Steam 云",
-        "家庭共享"
-      ],
-      "metacritic_score": 84,
-      "release_date": "2025 年 1 月 31 日",
-      "developers": [
-        "Polymorph Games"
-      ],
-      "publishers": [
-        "Polymorph Games"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/690830",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
-      "appid": 2407270,
-      "name": "AI LIMIT 无限机兵",
-      "discount": 35,
-      "original_price": "¥ 159.00",
-      "final_price": "¥ 103.35",
-      "final_price_num": 103.35,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "剩余时间",
-      "description": "在文明濒临灭亡的遥远未来，人们追寻着【净地】的传说，聚集到最后的城市——海汶斯威尔。在这款后启示录废土科幻ARPG中，你将扮演拥有再生之躯的机兵【阿丽莎】，在怪物横行的城市遗迹中探寻末日的真相，寻找世界新生的希望。",
-      "popularity": 23366,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2407270/header.jpg?t=1795143596",
-      "genres": [
-        "动作",
-        "冒险",
-        "独立",
-        "角色扮演"
-      ],
-      "categories": [
-        "单人",
-        "Steam 成就",
-        "完全支持控制器",
-        "推荐使用手柄",
-        "DualSense 控制器支持"
-      ],
-      "metacritic_score": 75,
-      "release_date": "2025 年 3 月 27 日",
-      "developers": [
-        "Sense Games"
-      ],
-      "publishers": [
-        "CE-Asia"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/2407270",
       "top_review": {
         "text": "暂无热门评论",
         "voted_up": null,
@@ -4286,7 +4521,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "周间特惠！12 月 17 日截止",
       "description": "在《Furi》和《Haven》制作组打造的全新生存攀岩游戏中，挑战自我，刷新登高记录。自由攀登, 仔细规划路线, 管理岩钉和资源，在无情的神之山中存活下来。探明艾瓦为实现一生的登顶目标，愿意付出什么代价。",
-      "popularity": 22081,
+      "popularity": 22097,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588550/header_schinese.jpg?t=1796726745",
       "genres": [
         "动作",
@@ -4334,7 +4569,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "周间特惠！12 月 14 日截止",
       "description": "一段第一人称视角的叙事故事，你将使用眨眼来控制剧情的情绪起伏和最终走向。通过创新的眼球追踪技术，你将沉浸到回忆世界当中。酸甜苦辣的整段人生将在你眼前重现。",
-      "popularity": 21794,
+      "popularity": 21821,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/header.jpg?t=1791145610",
       "genres": [
         "冒险",
@@ -4379,7 +4614,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "「在日渐沉没的世界里，我找到了你。」在不远的未来，海平面原因不明地急速上升，导致了地表多数都沉入海中。在一个逐渐沉入海中的平和小镇，属于少年和机器人少女的难忘夏日就这么开始了——",
-      "popularity": 21727,
+      "popularity": 21732,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1230140/header.jpg?t=1761759369",
       "genres": [
         "冒险",
@@ -4423,7 +4658,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "广受好评的 Red Dead Redemption 2 的前作首次登陆 PC 平台，在这款游戏中体验前亡命之徒约翰·马斯顿追捕臭名昭著的范德林德帮最后残余成员的故事。",
-      "popularity": 21708,
+      "popularity": 21729,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header_schinese.jpg?t=1781132266",
       "genres": [
         "动作"
@@ -4467,7 +4702,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "建立并扩展属于您自己的领土，解放村落，帮助村民，并招募其他人加入您的事业。了解关于你的背景故事并同时了解更多您不得不放弃的过去。指挥您的部队，通过战斗证明您的勇气，并巩固您作为人民英雄的地位。",
-      "popularity": 20725,
+      "popularity": 20737,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1812450/c3beb0e01c523f96e215092488dca15111fc83b5/header_alt_assets_3_schinese.jpg?t=1796668304",
       "genres": [
         "动作",
@@ -4506,43 +4741,44 @@
       }
     },
     {
-      "appid": 2947440,
-      "name": "SILENT HILL f",
-      "discount": 72,
-      "original_price": "¥ 298.00",
-      "final_price": "¥ 83.44",
-      "final_price_num": 83.44,
+      "appid": 492720,
+      "name": "Tropico 6",
+      "discount": 75,
+      "original_price": "¥ 199.00",
+      "final_price": "¥ 49.75",
+      "final_price_num": 49.75,
       "discount_expiration": null,
       "discount_expires_at": null,
-      "discount_deadline_text": "周末特惠！剩余时间",
-      "description": "主人公是居住在群山环绕的日本乡村小镇·戎之丘的高中生·深水雏子。 她的日常生活因为神秘白色“怪物”的出现突然崩塌。 她一边在面目全非的熟悉小镇中探索、战斗、解谜，一边迎来属于她的“结局”。",
-      "popularity": 20444,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
+      "discount_deadline_text": "特别促销！12 月 17 日截止",
+      "description": "总统阁下回来啦！政治动荡与社会动乱的时代，人民在呼唤有远见的领导人， 一位能以远见和智慧掌控国家命运的领袖。",
+      "popularity": 20093,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/492720/header.jpg?t=1755702256",
       "genres": [
-        "动作",
-        "冒险"
+        "模拟",
+        "策略"
       ],
       "categories": [
         "单人",
-        "Steam 成就",
-        "完全支持控制器",
-        "可选颜色",
-        "自定义音量控制"
+        "多人",
+        "玩家对战",
+        "线上玩家对战",
+        "合作"
       ],
-      "metacritic_score": null,
-      "release_date": "2025 年 9 月 24 日",
+      "metacritic_score": 78,
+      "release_date": "2019 年 3 月 29 日",
       "developers": [
-        "NeoBards Entertainment Ltd."
+        "Limbic Entertainment",
+        "Realmforge Studios"
       ],
       "publishers": [
-        "KONAMI"
+        "Kalypso Media"
       ],
       "platforms": {
         "windows": true,
-        "mac": false,
-        "linux": false
+        "mac": true,
+        "linux": true
       },
-      "url": "https://store.steampowered.com/app/2947440",
+      "url": "https://store.steampowered.com/app/492720",
       "top_review": {
         "text": "暂无热门评论",
         "voted_up": null,
@@ -4551,44 +4787,44 @@
       }
     },
     {
-      "appid": 1096530,
-      "name": "索拉斯塔：魔导师之冠",
-      "discount": 75,
-      "original_price": "¥ 108.00",
-      "final_price": "¥ 27.00",
-      "final_price_num": 27.0,
+      "appid": 2638890,
+      "name": "鬼武者 Way of the Sword",
+      "discount": 20,
+      "original_price": "¥ 298.00",
+      "final_price": "¥ 238.40",
+      "final_price_num": 238.4,
       "discount_expiration": null,
       "discount_expires_at": null,
-      "discount_deadline_text": "周间特惠！12 月 14 日截止",
-      "description": "《Solasta》是一款基于龙与地下城 SRD 5.1 版本规则手册的回合制战术角色扮演游戏。掷骰检定先攻，抓住进攻机会，组织好角色位置和战场的垂直平面。选择由你，命运由骰。传奇冒险即将开启。",
-      "popularity": 20096,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1096530/header.jpg?t=1772029038",
+      "discount_deadline_text": "特别促销！12 月 17 日截止",
+      "description": "本作是刀光血影、以牙还牙的极致动作游戏。在面目全非的“京都”，一位佩戴“鬼之笼手”的武士正四处奔波，斩杀猖獗肆虐的幻魔。在激烈的刀光剑影之中沐浴鲜血，不断寻求战斗的意义。前行的道路，终将通往何处？",
+      "popularity": 18926,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1794985748",
       "genres": [
+        "动作",
         "冒险",
-        "角色扮演",
-        "策略"
+        "角色扮演"
       ],
       "categories": [
         "单人",
-        "多人",
-        "合作",
-        "在线合作",
-        "跨平台多人"
+        "Steam 成就",
+        "完全支持控制器",
+        "Steam 集换式卡牌",
+        "Steam 云"
       ],
-      "metacritic_score": null,
-      "release_date": "2021 年 5 月 27 日",
+      "metacritic_score": 83,
+      "release_date": "2026 年 9 月 3 日",
       "developers": [
-        "Tactical Adventures"
+        "CAPCOM Co., Ltd."
       ],
       "publishers": [
-        "Tactical Adventures"
+        "CAPCOM Co., Ltd."
       ],
       "platforms": {
         "windows": true,
-        "mac": true,
+        "mac": false,
         "linux": false
       },
-      "url": "https://store.steampowered.com/app/1096530",
+      "url": "https://store.steampowered.com/app/2638890",
       "top_review": {
         "text": "暂无热门评论",
         "voted_up": null,
@@ -4607,7 +4843,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "戴上远古面甲，获得神明之力，操控任意部落成员，招募族人并建立自动化部落，与朋友一起在庞大的古文明开放世界中生存、扩张并创造属于你的文明。",
-      "popularity": 18922,
+      "popularity": 18924,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2646460/226f68110fdb576aa0cadd68ff741426c3c2071f/header_schinese.jpg?t=1794366233",
       "genres": [
         "冒险",
@@ -4644,52 +4880,6 @@
       }
     },
     {
-      "appid": 2638890,
-      "name": "鬼武者 Way of the Sword",
-      "discount": 20,
-      "original_price": "¥ 298.00",
-      "final_price": "¥ 238.40",
-      "final_price_num": 238.4,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "特别促销！12 月 17 日截止",
-      "description": "本作是刀光血影、以牙还牙的极致动作游戏。在面目全非的“京都”，一位佩戴“鬼之笼手”的武士正四处奔波，斩杀猖獗肆虐的幻魔。在激烈的刀光剑影之中沐浴鲜血，不断寻求战斗的意义。前行的道路，终将通往何处？",
-      "popularity": 18905,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1794985748",
-      "genres": [
-        "动作",
-        "冒险",
-        "角色扮演"
-      ],
-      "categories": [
-        "单人",
-        "Steam 成就",
-        "完全支持控制器",
-        "Steam 集换式卡牌",
-        "Steam 云"
-      ],
-      "metacritic_score": 83,
-      "release_date": "2026 年 9 月 3 日",
-      "developers": [
-        "CAPCOM Co., Ltd."
-      ],
-      "publishers": [
-        "CAPCOM Co., Ltd."
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/2638890",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
       "appid": 292000,
       "name": "No More Room in Hell 2",
       "discount": 40,
@@ -4700,7 +4890,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "整周特惠！ 12 月 14 日截止",
       "description": "《No More Room in Hell 2》是一款惊险刺激的 8 人丧尸射击游戏。 冲破无穷无尽的亡灵尸潮，严防感染，与同伴在炼狱之中艰难求生。",
-      "popularity": 18594,
+      "popularity": 18615,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292000/ba33a8aef67d6a1e3b17b0f1689731334c1ec541/header.jpg?t=1792676244",
       "genres": [
         "动作",
@@ -4735,52 +4925,6 @@
       }
     },
     {
-      "appid": 2114740,
-      "name": "神之亵渎2",
-      "discount": 75,
-      "original_price": "¥ 130.00",
-      "final_price": "¥ 32.50",
-      "final_price_num": 32.5,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "剩余时间",
-      "description": "“悔罪者一号”在《神之亵渎2》醒来，再次陷入对抗“奇迹”永无休止的旅程。深入这个危险新世界，里头充满谜团和秘密等待您去发现，众多可怕敌人将阻挡您完成目标，您必须杀出一条血路，想办法彻底终结这个循环。",
-      "popularity": 17813,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114740/07bea0eaba775eb90c84138add6d242101d4d698/header_schinese.jpg?t=1790929406",
-      "genres": [
-        "动作",
-        "冒险",
-        "独立"
-      ],
-      "categories": [
-        "单人",
-        "Steam 成就",
-        "完全支持控制器",
-        "推荐使用手柄",
-        "DUALSHOCK 控制器支持"
-      ],
-      "metacritic_score": 83,
-      "release_date": "2023 年 8 月 24 日",
-      "developers": [
-        "The Game Kitchen"
-      ],
-      "publishers": [
-        "Team17"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/2114740",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
       "appid": 4080220,
       "name": "EA SPORTS FC™ 27",
       "discount": 60,
@@ -4791,7 +4935,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 15 日截止",
       "description": "欢迎在《EA SPORTS FC™ 27》中体验全世界的游戏。 踏入 The Grounds，体验这座连接街头与球场的足球乐园；随着灵感源自社区反馈的创新带来更真实的足球玩法，在每一种模式中感受更强的掌控力。",
-      "popularity": 17771,
+      "popularity": 17858,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1796407205",
       "genres": [
         "模拟",
@@ -4827,6 +4971,52 @@
       }
     },
     {
+      "appid": 2114740,
+      "name": "神之亵渎2",
+      "discount": 75,
+      "original_price": "¥ 130.00",
+      "final_price": "¥ 32.50",
+      "final_price_num": 32.5,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "剩余时间",
+      "description": "“悔罪者一号”在《神之亵渎2》醒来，再次陷入对抗“奇迹”永无休止的旅程。深入这个危险新世界，里头充满谜团和秘密等待您去发现，众多可怕敌人将阻挡您完成目标，您必须杀出一条血路，想办法彻底终结这个循环。",
+      "popularity": 17818,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114740/07bea0eaba775eb90c84138add6d242101d4d698/header_schinese.jpg?t=1790929406",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "categories": [
+        "单人",
+        "Steam 成就",
+        "完全支持控制器",
+        "推荐使用手柄",
+        "DUALSHOCK 控制器支持"
+      ],
+      "metacritic_score": 83,
+      "release_date": "2023 年 8 月 24 日",
+      "developers": [
+        "The Game Kitchen"
+      ],
+      "publishers": [
+        "Team17"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/2114740",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
       "appid": 1190970,
       "name": "房产达人 2",
       "discount": 45,
@@ -4837,7 +5027,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "这款轻松的装修类游戏能让你的烦恼烟消云散！你可以购买、装修、出售房屋，以此成为当地的商业传奇。或者拿起你的电动工具，从零开始建造任何东西！这款游戏支持2-4人在线合作模式，让你可以同时在沙盒模式和故事模式中随意畅玩。",
-      "popularity": 17308,
+      "popularity": 17312,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1190970/a8c4bf872d073e27e96c2179e19a5cd9971bfd2e/header.jpg?t=1795088325",
       "genres": [
         "休闲",
@@ -4873,46 +5063,45 @@
       }
     },
     {
-      "appid": 1465460,
-      "name": "Infection Free Zone (无感染区)",
-      "discount": 30,
-      "original_price": "¥ 88.00",
-      "final_price": "¥ 61.60",
-      "final_price_num": 61.6,
+      "appid": 3058630,
+      "name": "《神力科莎EVO》  Assetto Corsa EVO",
+      "discount": 20,
+      "original_price": "¥ 198.00",
+      "final_price": "¥ 158.40",
+      "final_price_num": 158.4,
       "discount_expiration": null,
       "discount_expires_at": null,
-      "discount_deadline_text": "特别促销！12 月 11 日截止",
-      "description": "病毒在全球肆虐，城市幸存者的命运就掌握在你手中。选择一个聚居地，重建并改造建筑，打造出自给自足的安全区。夜幕降临后，你必须抵御来袭的感染者，保卫家园！ 游戏使用了真实地理数据，你可以在全球任意城市游玩",
-      "popularity": 17083,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465460/2ef07dc94864deedc7b5ac437e4da1bb78a2b808/header_alt_assets_4.jpg?t=1796056231",
+      "discount_deadline_text": "特别促销！12 月 17 日截止",
+      "description": "作为有史以来最受欢迎的多平台驾驶模拟游戏的续作，《神力科莎EVO》将刷新真实性与游戏功能的定义。与前作一样，《神力科莎EVO》将包含历史上多种不同年代、不同等级的车型与赛道。",
+      "popularity": 17293,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058630/69faf70b7cbaa0f576969a54d04e31dc238fa723/header_alt_assets_8.jpg?t=1796819011",
       "genres": [
-        "动作",
-        "独立",
+        "竞速",
         "模拟",
-        "策略",
+        "体育",
         "抢先体验"
       ],
       "categories": [
         "单人",
-        "Steam 成就",
-        "Steam 创意工坊",
-        "Steam 云",
-        "包含关卡编辑器"
+        "已支持 VR",
+        "推荐使用手柄",
+        "DualSense 控制器支持",
+        "DualSense 控制器支持"
       ],
       "metacritic_score": null,
-      "release_date": "2024 年 4 月 11 日",
+      "release_date": "2025 年 1 月 16 日",
       "developers": [
-        "Jutsu Games"
+        "KUNOS Simulazioni"
       ],
       "publishers": [
-        "Games Operators"
+        "505 Games"
       ],
       "platforms": {
         "windows": true,
         "mac": false,
         "linux": false
       },
-      "url": "https://store.steampowered.com/app/1465460",
+      "url": "https://store.steampowered.com/app/3058630",
       "top_review": {
         "text": "暂无热门评论",
         "voted_up": null,
@@ -4931,7 +5120,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 16 日截止",
       "description": "一款主打硬核战斗与穿行探索的复古奇幻动作RPG。踏上冒险旅程，前往神秘的尼亚希德岛，寻找你失踪的父王。此乃邪恶势力盘踞之地，处处藏有奥秘玄机，而沉睡的女王也已渐渐苏醒……",
-      "popularity": 16444,
+      "popularity": 16552,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/acc69afafb9d75c2f3b38b177c16a4b4b5a734c0/header_schinese.jpg?t=1796296483",
       "genres": [
         "动作",
@@ -4968,6 +5157,51 @@
       }
     },
     {
+      "appid": 1164940,
+      "name": "海参2",
+      "discount": 80,
+      "original_price": "¥ 130.00",
+      "final_price": "¥ 26.00",
+      "final_price_num": 26.0,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "剩余时间",
+      "description": "《海参2》是一款背景设置在遥远未来、动作性十足的血腥第一人称射击游戏。在这款硬核的疯狂射击游戏中，对敌人释放猛烈炮火、躲避子弹并留下毁灭的痕迹，成为一名顶尖狠角色。",
+      "popularity": 16515,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1164940/93f45878263992a001485b14181cf32e3c45a61a/header_schinese.jpg?t=1796058903",
+      "genres": [
+        "动作",
+        "独立"
+      ],
+      "categories": [
+        "单人",
+        "Steam 成就",
+        "完全支持控制器",
+        "DUALSHOCK 控制器支持",
+        "DualSense 控制器支持"
+      ],
+      "metacritic_score": 79,
+      "release_date": "2023 年 6 月 21 日",
+      "developers": [
+        "Trepang Studios"
+      ],
+      "publishers": [
+        "Team17"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/1164940",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
       "appid": 2399420,
       "name": "Le Mans Ultimate",
       "discount": 45,
@@ -4978,7 +5212,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "剩余时间",
       "description": "勒芒是一个不断发展的故事……由激情、速度和荣耀驱动。 勒芒终极版——国际汽联世界耐力锦标赛和勒芒24小时耐力赛的官方游戏。",
-      "popularity": 16219,
+      "popularity": 16239,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399420/f510badbf573eecdf529ae735a49331f4b9919be/header.jpg?t=1796739109",
       "genres": [
         "竞速",
@@ -5024,7 +5258,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "你破产了，砸碎存钱罐，《账单必须支付》。一款短小精悍的主动式放置游戏。赚钱、升级，摆脱债务！",
-      "popularity": 15804,
+      "popularity": 15815,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4421010/19abfca5c44bcab9a23b62576dcf6a2eb206e19b/header_schinese.jpg?t=1794767688",
       "genres": [
         "动作",
@@ -5072,7 +5306,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "每日特惠！12 月 17 日截止",
       "description": "《Scorn》是一款氛围诡谲的第一人称恐怖冒险游戏，背景设定在充斥着怪异形体与昏暗光影之下的噩梦世界。",
-      "popularity": 15243,
+      "popularity": 15248,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/698670/header.jpg?t=1706178006",
       "genres": [
         "动作",
@@ -5118,7 +5352,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "深入体验字如其名的“超·大”工厂建造世界！建设规模庞大的多层工厂，用稳健高效的自动化产线尽情兑现您的规划才智！各种升级自动化挑战层出不穷，不过您大可以顺着步子悠着来——反正没有敌人出来捣乱。",
-      "popularity": 15104,
+      "popularity": 15105,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2162800/a92ba55d12c3661a2334bccc6d4e349237091d87/header_schinese.jpg?t=1796593567",
       "genres": [
         "休闲",
@@ -5156,6 +5390,51 @@
       }
     },
     {
+      "appid": 339340,
+      "name": "Resident Evil 0",
+      "discount": 75,
+      "original_price": "¥ 98.00",
+      "final_price": "¥ 24.50",
+      "final_price_num": 24.5,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "特别促销！12 月 17 日截止",
+      "description": "重制版之Resident Evil 0包括令人惊叹的HD画面、可选择之现代化控制及更多的新元素。",
+      "popularity": 15004,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/339340/header.jpg?t=1768953920",
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "categories": [
+        "单人",
+        "Steam 成就",
+        "完全支持控制器",
+        "Steam 集换式卡牌",
+        "Steam 云"
+      ],
+      "metacritic_score": null,
+      "release_date": "2016 年 1 月 19 日",
+      "developers": [
+        "CAPCOM Co., Ltd."
+      ],
+      "publishers": [
+        "CAPCOM Co., Ltd."
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/339340",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
       "appid": 1267910,
       "name": "Melvor Idle 梅尔沃放置",
       "discount": 60,
@@ -5166,7 +5445,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "以《RuneScape》为灵感来源，《Melvor Idle》提取了冒险类游戏让人欲罢不能的精华本质，并将之转化成最纯净的形式！这是一款拥有丰富内容，而且糅合了熟悉的氛围以及让人耳目一新的游戏体验的放置类/增量游戏。在充满禅意的静谧之中精通 20 种以上的技能。",
-      "popularity": 14863,
+      "popularity": 14866,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267910/header_schinese.jpg?t=1789749689",
       "genres": [
         "冒险",
@@ -5202,51 +5481,6 @@
       }
     },
     {
-      "appid": 2417610,
-      "name": "METAL GEAR SOLID Δ: SNAKE EATER",
-      "discount": 40,
-      "original_price": "¥ 218.00",
-      "final_price": "¥ 130.80",
-      "final_price_num": 130.8,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "周末特惠！剩余时间",
-      "description": "全部故事的起点。 以2004年推出的「METAL GEAR SOLID 3 SNAKE EATER」为范本的重制版作品。 在维持原作剧情与世界观的同时，透过最新的画面与富立体感的音效表现，享受在丛林中的极致求生匿踪动作体验。",
-      "popularity": 14125,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2417610/05c97cbcd0cfc27c8ed6c7fc6d81e0995aa2a7d4/header.jpg?t=1762249119",
-      "genres": [
-        "动作",
-        "冒险"
-      ],
-      "categories": [
-        "单人",
-        "多人",
-        "玩家对战",
-        "线上玩家对战",
-        "Steam 成就"
-      ],
-      "metacritic_score": null,
-      "release_date": "2025 年 8 月 28 日",
-      "developers": [
-        "KONAMI"
-      ],
-      "publishers": [
-        "KONAMI"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/2417610",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
       "appid": 2688950,
       "name": "过山车之星2",
       "discount": 70,
@@ -5257,8 +5491,8 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "建造和自定义创建惊险刺激的过山车和令人叹为观止的水上滑梯，管理终极主题公园体验，并分享您史诗般的作品。准备好逐浪嬉戏了吗？",
-      "popularity": 13743,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/header_schinese.jpg?t=1796209669",
+      "popularity": 13748,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/67dcd84097b8a8edfd687e76e7cf3083d06712c7/header_alt_assets_5_schinese.jpg?t=1796814336",
       "genres": [
         "模拟",
         "策略"
@@ -5300,10 +5534,10 @@
       "final_price_num": 79.2,
       "discount_expiration": null,
       "discount_expires_at": null,
-      "discount_deadline_text": "特别促销！12 月 11 日截止",
+      "discount_deadline_text": "剩余时间",
       "description": "SULFUR《火湖》是一款新颖的老式动作冒险游戏：智取敌人、寻找宝藏、改进武器、驾驭力量。继续深入，找到答案，了结这一切。",
-      "popularity": 13427,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124120/949b6a3359a18777b9ebe296f4ba9c257278f08f/header_alt_assets_10_schinese.jpg?t=1796318917",
+      "popularity": 13444,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124120/949b6a3359a18777b9ebe296f4ba9c257278f08f/header_alt_assets_10_schinese.jpg?t=1796806132",
       "genres": [
         "动作",
         "冒险",
@@ -5340,50 +5574,6 @@
       }
     },
     {
-      "appid": 3556750,
-      "name": "Warhammer 40,000: Dawn of War - Definitive Edition",
-      "discount": 35,
-      "original_price": "¥ 102.00",
-      "final_price": "¥ 66.30",
-      "final_price_num": 66.3,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "特别促销！12 月 17 日截止",
-      "description": "《Warhammer 40,000: Dawn of War》终极版将为您带来《Dawn of War》的终极完整体验，包含原版《Dawn of War》及其所有扩展内容，并升级了画面效果、改良了镜头，同时支持 64 位平台。",
-      "popularity": 13009,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3556750/f60b47fa49e3582f21c39f6b123fb59e2b441292/header.jpg?t=1783120204",
-      "genres": [
-        "策略"
-      ],
-      "categories": [
-        "单人",
-        "多人",
-        "玩家对战",
-        "线上玩家对战",
-        "合作"
-      ],
-      "metacritic_score": null,
-      "release_date": "2025 年 8 月 14 日",
-      "developers": [
-        "Relic Entertainment"
-      ],
-      "publishers": [
-        "Relic Entertainment "
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/3556750",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
       "appid": 2958130,
       "name": "侏罗纪世界：进化 3",
       "discount": 50,
@@ -5394,7 +5584,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "打造您自己的侏罗纪世界，奇妙体验再度升级。幼年恐龙系列首次登场，恐龙世代相传的大业就在你手中。在全球范围内广泛打造史前公园，借助强大的全新创意工具让想象力插上翅膀。",
-      "popularity": 12334,
+      "popularity": 12353,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/f47d9b47679771129cf73ab25115e3e9d8c8227d/header_alt_assets_1_schinese.jpg?t=1796728966",
       "genres": [
         "模拟",
@@ -5429,6 +5619,53 @@
       }
     },
     {
+      "appid": 333640,
+      "name": "Caves of Qud",
+      "discount": 20,
+      "original_price": "¥ 109.00",
+      "final_price": "¥ 87.20",
+      "final_price_num": 87.2,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "特别促销！12 月 14 日截止",
+      "description": "《卡德洞窟》是一部深受复古未来主义影响，具有深度模拟，遍布智能植物的科学幻想风格Roguelike史诗。踏入这片异域，凿穿被重重掩埋的千年文明。",
+      "popularity": 12215,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333640/3372cf04e4817e749bb274f2b2d780981535bdbb/header.jpg?t=1796680664",
+      "genres": [
+        "冒险",
+        "独立",
+        "角色扮演",
+        "策略"
+      ],
+      "categories": [
+        "单人",
+        "Steam 成就",
+        "完全支持控制器",
+        "Steam 创意工坊",
+        "DUALSHOCK 控制器支持"
+      ],
+      "metacritic_score": 91,
+      "release_date": "2024 年 12 月 5 日",
+      "developers": [
+        "Freehold Games"
+      ],
+      "publishers": [
+        "Kitfox Games"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "url": "https://store.steampowered.com/app/333640",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
       "appid": 690640,
       "name": "Trine 4: The Nightmare Prince",
       "discount": 90,
@@ -5439,7 +5676,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 12 日截止",
       "description": "The best-selling Trine series returns to the magic of 2.5D! Join three iconic heroes as they set off on a quest through fantastical fairytale landscapes to save the world from the Nightmare Prince's shadows.",
-      "popularity": 11805,
+      "popularity": 11807,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690640/64169d6388ed69eb94b7c9d77e4e7fb80f597025/header.jpg?t=1793616299",
       "genres": [
         "动作",
@@ -5486,7 +5723,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "《KINGDOM HEARTS -HD 1.5+2.5 ReMIX-》于Steam登场！本作收录以“KINGDOM HEARTS”系列第一部作品为首的六部关键作品。 现在就踏上如梦似幻的冒险之旅。",
-      "popularity": 11563,
+      "popularity": 11568,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2552430/header.jpg?t=1796385773",
       "genres": [
         "动作",
@@ -5532,7 +5769,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "剩余时间",
       "description": "《冲就完事模拟器》强势回归，带来崭新地点、登峰“皂”极的清洁设备和亮点四射的特色玩法。无论是独自工作还是与小伙伴共事，都能轻松将脏污环境变得清爽宜人。想获得满足感？洒洒水啦！",
-      "popularity": 11366,
+      "popularity": 11371,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2968420/91fea40a711c5a74cce1bb1a9e05c48a379f6aa0/header.jpg?t=1796312896",
       "genres": [
         "休闲",
@@ -5568,6 +5805,52 @@
       }
     },
     {
+      "appid": 320240,
+      "name": "We Happy Few",
+      "discount": 75,
+      "original_price": "¥ 248.00",
+      "final_price": "¥ 62.00",
+      "final_price_num": 62.0,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "每日特惠！12 月 17 日截止",
+      "description": "独立工作室为您带来了一丝迥异之风，We Happy Few 是一款动作冒险类游戏，故事背景设定在架空的1960年代英国的一座城市，这座城市毒品泛滥，并且充满复古未来主义风格。而你的任务是伪装、战斗并想办法逃离这个充满妄想和滥用毒品的世界。",
+      "popularity": 11250,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/320240/header.jpg?t=1791208909",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "categories": [
+        "单人",
+        "Steam 成就",
+        "完全支持控制器",
+        "Steam 创意工坊",
+        "Steam 云"
+      ],
+      "metacritic_score": 62,
+      "release_date": "2018 年 8 月 10 日",
+      "developers": [
+        "Compulsion Games"
+      ],
+      "publishers": [
+        "Compulsion Games"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/320240",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
       "appid": 718670,
       "name": "《密教模拟器 (Cultist Simulator)》",
       "discount": 60,
@@ -5578,7 +5861,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 14 日截止",
       "description": "逐忌宝，唤异神，创密教。《密教模拟器 (Cultist Simulator)》是一款有关天启与渴慕的游戏，来自《堕落伦敦 (Fallen London)》与《无光之海 (Sunless Sea)》的制作人 Alexis Kennedy。玩家将扮演一名探索邪恶奥秘之人，而背景则设立在一个拥有隐世诸神与多重秘史的世界的1920年代。",
-      "popularity": 10978,
+      "popularity": 10979,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/718670/header_schinese.jpg?t=1761059623",
       "genres": [
         "独立",
@@ -5614,52 +5897,6 @@
       }
     },
     {
-      "appid": 1259980,
-      "name": "RIDE 4",
-      "discount": 85,
-      "original_price": "¥ 239.00",
-      "final_price": "¥ 35.85",
-      "final_price_num": 35.85,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "剩余时间",
-      "description": "准备好感受车迷所能享受的绝佳游戏体验了吗？ RIDE 4中数百辆的摩托车、数十条赛道和前所未有的真实感，将点燃你的竞速之魂。",
-      "popularity": 9954,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259980/header.jpg?t=1763029644",
-      "genres": [
-        "竞速",
-        "模拟",
-        "体育"
-      ],
-      "categories": [
-        "单人",
-        "多人",
-        "玩家对战",
-        "线上玩家对战",
-        "Steam 成就"
-      ],
-      "metacritic_score": null,
-      "release_date": "2020 年 10 月 8 日",
-      "developers": [
-        "Milestone S.r.l."
-      ],
-      "publishers": [
-        "Milestone S.r.l."
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/1259980",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
       "appid": 3834090,
       "name": "YAPYAP",
       "discount": 30,
@@ -5670,7 +5907,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 15 日截止",
       "description": "这是一款需要你念出咒语施展魔法的多人合作爆笑恐怖游戏！喊上你的最多五位损友化身魔法仆从，组队潜入死对头的塔楼搞个天翻地覆。悄悄摸进塔楼深处，躲开那些长得奇形怪状还爱嗷嗷叫的守护魔兽 —— 记住，被追得屁滚尿流的时候，千万别慌不择路嘴瓢念放错法术，不然队友可能会被你的 “骚操作” 坑到当场去世！",
-      "popularity": 9864,
+      "popularity": 9869,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834090/399b7aa5bd9ea359e6d77cec3032758ea27c597b/header.jpg?t=1787811589",
       "genres": [
         "动作"
@@ -5714,7 +5951,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "1980年，德克萨斯州。沃尔顿市陷入了丧尸大爆发之中。玩家要带领一群绝望的幸存者从一个避难所迁往另一个避难所，通过搜刮、制作和战斗，在这场残酷无情的争斗中力求存活下来。你必须做出明智计划，团结一致，而最重要的是，如果你想活下来，就必须不断前行。",
-      "popularity": 9682,
+      "popularity": 9688,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2239710/8acd74f70d418518d374a7e5a1a545bddb6623ad/header_alt_assets_19_schinese.jpg?t=1796702452",
       "genres": [
         "动作",
@@ -5752,6 +5989,99 @@
       }
     },
     {
+      "appid": 2753900,
+      "name": "王之凝视 (The King is Watching)",
+      "discount": 50,
+      "original_price": "¥ 49.00",
+      "final_price": "¥ 24.50",
+      "final_price_num": 24.5,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "特别促销！12 月 16 日截止",
+      "description": "《王之凝视》是一款Roguelite风格的王国建造类游戏。您需要在资源、生产、训练军队之间兼顾平衡，在每场游戏中灵活应对独一无二的事件",
+      "popularity": 9467,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753900/0c6db2fe551a14a14f1d1d7e0fa8734e4fbd14cf/header_alt_assets_5_schinese.jpg?t=1796814808",
+      "genres": [
+        "独立",
+        "策略"
+      ],
+      "categories": [
+        "单人",
+        "Steam 成就",
+        "完全支持控制器",
+        "DUALSHOCK 控制器支持",
+        "DualSense 控制器支持"
+      ],
+      "metacritic_score": null,
+      "release_date": "2025 年 7 月 21 日",
+      "developers": [
+        "Hypnohead"
+      ],
+      "publishers": [
+        "tinyBuild"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/2753900",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
+      "appid": 4078430,
+      "name": "星球大战：银河赛车手™",
+      "discount": 30,
+      "original_price": "¥ 304.00",
+      "final_price": "¥ 212.80",
+      "final_price_num": 212.8,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "特别促销！12 月 17 日截止",
+      "description": "《星球大战：银河赛车手™》是一款以竞速为核心的惊险赛车游戏，重新定义了赛车游戏的概念，以法外之地外环星域为游戏背景。帝国覆灭之后，银河系得到了重建，银河联赛也应运而生：这是一个未经官方认可的地下赛车联盟，在各大财团的资金支持下，飞行员会在混乱中一决高下，争夺冠军。",
+      "popularity": 9262,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/e1017a02f2a3747c9059d255136fa1331e189b16/header_alt_assets_0.jpg?t=1796720978",
+      "genres": [
+        "动作",
+        "冒险",
+        "竞速",
+        "模拟",
+        "体育"
+      ],
+      "categories": [
+        "单人",
+        "多人",
+        "玩家对战",
+        "线上玩家对战",
+        "跨平台多人"
+      ],
+      "metacritic_score": null,
+      "release_date": "2026 年 10 月 6 日",
+      "developers": [
+        "Fuse Games"
+      ],
+      "publishers": [
+        "Secret Mode"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/4078430",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
       "appid": 1498570,
       "name": "THE KING OF FIGHTERS XV",
       "discount": 75,
@@ -5762,7 +6092,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 22 日截止",
       "description": "粉碎！突破想象 突破一切的新生『15』！",
-      "popularity": 8610,
+      "popularity": 8611,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1498570/header.jpg?t=1742873915",
       "genres": [
         "动作"
@@ -5806,7 +6136,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 13 日截止",
       "description": "你将扮演一位父亲，引导女儿在魔法国度的学园中茁壮成长。养成方式多种多样：读书学习、打工挣钱……修习剑术也是不错的出路。根据你所作出的选择，海量的故事文本可导向超过50种分支结局。来亲手养育出世界第一可爱的小公主吧！",
-      "popularity": 8529,
+      "popularity": 8534,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3562120/60f2b62fc2e813878ab5aab0f9db63cb7f4fb92c/header_alt_assets_1_schinese.jpg?t=1796729823",
       "genres": [
         "冒险",
@@ -5854,7 +6184,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 16 日截止",
       "description": "全新生存恐怖体验，尽在《时间旅者：重生曙光》在残酷的未来废土世界求生，对抗梦魇般的融合怪物，穿梭时空收割灵魂，同时探寻那场让人类毁灭的末日灾变起源。",
-      "popularity": 8491,
+      "popularity": 8501,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/7eb7c03df66e711a68b101bcd00104eea6af2ba1/header_alt_assets_6.jpg?t=1796315186",
       "genres": [
         "动作"
@@ -5898,7 +6228,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 16 日截止",
       "description": "三国的故事由你书写！《英雄立志传：三国志》是一款单机RPG游戏，你扮演一位英雄在汉末三国世界里做任何你想做的事。或扮演良将辅佐明君统一天下，或扮演君主割据一方，或扮演在野武将建立私军影响天下大势。交友结义，恋爱娶妻生子、经营家族、管理地产、在名山大川之中隐世修炼，培养自身及家族成员的武学口才，操练强军，或以不同视角体验与改变历史大事，或以权谋联立四方，或以兵锋横扫天下，使天下归心。",
-      "popularity": 7957,
+      "popularity": 7966,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3020510/6080e48e30c65599cedb4f63ef970dc48ed6cb88/header_schinese.jpg?t=1793698016",
       "genres": [
         "独立",
@@ -5945,7 +6275,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "每日特惠！12 月 15 日截止",
       "description": "举起宝剑，吟唱魔法，驾驶天铠。宿命残响是一款16位像素风格的角色扮演游戏，设定于机甲与巨龙并存的奇幻世界。",
-      "popularity": 7905,
+      "popularity": 7910,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229240/header_schinese.jpg?t=1796652333",
       "genres": [
         "独立",
@@ -5991,7 +6321,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "投身《动物园之星 2》，打造野趣盎然的世界。建造环球特色动物园，守护自然生灵百态，保育陆生、水生与飞行物种，更能跳出园区边界，将动物放归广袤的野生动物保护区。",
-      "popularity": 7751,
+      "popularity": 7763,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219030/fbb25f7da79e75dc595a72534a53ac02bbec854f/header_schinese.jpg?t=1796056795",
       "genres": [
         "模拟",
@@ -6036,7 +6366,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "周间特惠！12 月 14 日截止",
       "description": "《小小书店》是一款以【书店经营 + 剧情互动 + 收集探索】为核心的治愈系模拟游戏。逃离朝九晚五，开着房车去海边卖书吧！在这款由真实图书数据驱动的经营游戏中，你需要进货、摆摊、根据当地人口味推荐书籍，全书目已进行深度中文本地化。装修你的移动书店，在慢生活中赚取第一桶金。",
-      "popularity": 7423,
+      "popularity": 7431,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2133760/01205a10a19f4c0efee8633612da0b5078e9b4b3/header_schinese.jpg?t=1796667829",
       "genres": [
         "休闲",
@@ -6084,7 +6414,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "《银松镇》是一款生存、恐怖、类银河战士恶魔城游戏，背景设定在美国小镇。在噩梦般的恐怖中奋战，破解重重谜题，同时管理稀缺资源，逐步揭开那些可能掌握救赎之钥的谜团。",
-      "popularity": 7337,
+      "popularity": 7361,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2333000/4a1a2b88d7536022bba475e7d13879c03853f8b5/header_schinese.jpg?t=1793974979",
       "genres": [
         "动作",
@@ -6131,7 +6461,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "《机械狂欢》是一款主打暴力美学的派对游戏合集。本作中，失败不仅仅是输掉比赛，更意味着“命丧黄泉”。召集您的冤种朋友，并在这场以命搏命的较量中，证明自己“命不该绝”吧。危险与机会共存！",
-      "popularity": 7042,
+      "popularity": 7049,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4108000/bf97e80547a68eac1ad2c481c2f64b6e276d5801/header_schinese.jpg?t=1795691132",
       "genres": [
         "动作",
@@ -6167,50 +6497,6 @@
       }
     },
     {
-      "appid": 1069660,
-      "name": "Ultimate Admiral: Dreadnoughts",
-      "discount": 75,
-      "original_price": "¥ 128.00",
-      "final_price": "¥ 32.00",
-      "final_price_num": 32.0,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "每日特惠！12 月 14 日截止",
-      "description": "Design warships the way you want them, command fleets, win the naval arms race for your nation!",
-      "popularity": 6732,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1069660/header.jpg?t=1735385538",
-      "genres": [
-        "独立",
-        "角色扮演",
-        "模拟",
-        "策略"
-      ],
-      "categories": [
-        "单人",
-        "家庭共享"
-      ],
-      "metacritic_score": null,
-      "release_date": "2023 年 1 月 25 日",
-      "developers": [
-        "Game-Labs"
-      ],
-      "publishers": [
-        "Game-Labs"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/1069660",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
       "appid": 4954910,
       "name": "Scam With Your Friends",
       "discount": 20,
@@ -6221,7 +6507,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 12 日截止",
       "description": "和朋友们一起经营一家诈骗呼叫中心。用越来越荒唐的骗局，骗光 AI 来电者毕生的积蓄。完成每日指标，把办公室搅得天翻地覆，并在暴怒成性的老板面前熬过一场残酷的绩效考核。",
-      "popularity": 6602,
+      "popularity": 6615,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4954910/128effac3212fc1b92b4f6cd8891995df0d4b199/header.jpg?t=1796334545",
       "genres": [
         "动作",
@@ -6271,7 +6557,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "节奏地牢系列全新节奏游戏续作，震撼归来！意外落入怪异新世界的凯登丝，不得不拿起乐器对抗神秘裂隙中涌出的怪物大军！伴随出自 Danny Baranowsky 等优秀作曲家之手的原创配乐，迎战令人热血沸腾的节奏裂隙，每个节拍都将是一场激烈交锋。",
-      "popularity": 6360,
+      "popularity": 6367,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073250/ed6c2cdeb19b3acfe8d152e49bfdcc208fedefa1/header_alt_assets_15_schinese.jpg?t=1796353948",
       "genres": [
         "动作",
@@ -6318,7 +6604,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "剩余时间",
       "description": "这是一个以被诅咒的洋馆为背景的哥特式悬疑故事。「海市蜃楼之馆」是一部讲述跨越千年的悲剧、人性及狂乱的长篇视觉小说。",
-      "popularity": 6339,
+      "popularity": 6342,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/303310/header_schinese.jpg?t=1790274178",
       "genres": [
         "冒险"
@@ -6362,7 +6648,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "这是一款在线合作游戏，你将化身为一只小地精，闯入民宅制造混乱。躲避各种危险，改造偷来的家居物品，通过完成任务满足地精王的要求。制作装备并升级家园——让任务越做越顺手，捣蛋越来越成功。",
-      "popularity": 6292,
+      "popularity": 6295,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3844970/d44e878d08426747cab87cd465ad1667fba5a6f8/header_schinese.jpg?t=1796336935",
       "genres": [
         "动作",
@@ -6407,7 +6693,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "周间特惠！12 月 17 日截止",
       "description": "你，就是病原体。在这款细胞肉鸽射击游戏中，化身孤独的寄生者感染人体。收集细胞器，进化自身，在这场与宿主免疫系统的微观军备竞赛中脱颖而出。征服这片瑰丽而精巧、程序生成的微小世界。",
-      "popularity": 6232,
+      "popularity": 6242,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3808690/30ce7b6efc7d85e1005e533e8b76ab0d0e736048/header_alt_assets_2_schinese.jpg?t=1796761089",
       "genres": [
         "动作",
@@ -6454,7 +6740,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "“Monster Hunter”系列RPG第3弹！ 双龙降世，命运于此刻交织。 “Monster Hunter Stories”是一个RPG游戏系列， 玩家将会成为与怪物建立羁绊，对其加以培育并与之共存的“怪物骑士”，尽情体验“Monster Hunter”的世界。",
-      "popularity": 6177,
+      "popularity": 6181,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2852190/427b69c83e34738f437eedb94607ed79847b294e/header_schinese.jpg?t=1796191106",
       "genres": [
         "冒险",
@@ -6499,7 +6785,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "剩余时间",
       "description": "在拥有 4K 画质并以 60 FPS 顺畅运行的《Overcooked! 1》和《Overcooked! 2》中，尽情体验洋葱王国的一切。彻底重制、重新烹调。享受超过 200 个关卡 (7 个全新关卡) 和 80 位以上的大厨 (22 位全新大厨)，这是终极的《Overcooked!》游戏体验。",
-      "popularity": 5974,
+      "popularity": 5983,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1243830/header.jpg?t=1788969190",
       "genres": [
         "休闲",
@@ -6547,7 +6833,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 13 日截止",
       "description": "《墨境》是一款水墨风动作Roguelite游戏。在猎杀狐妖的过程中，你发现自己的命运被所谓的“天道”掌控着，只有逃离这个世界，才有可能获得真正的自由。黄粱一梦，猝然而醒：“我虽凡尘微末，也当以剑代笔，纵横天下，快意人生！”",
-      "popularity": 5309,
+      "popularity": 5312,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2597080/c26009f217e53cecde11f1b8270ef389653f15f6/header_schinese.jpg?t=1792048121",
       "genres": [
         "动作",
@@ -6594,7 +6880,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 16 日截止",
       "description": "《晕晕电波症候群》是一款节奏冒险游戏。某个家里蹲少女吸食电波歌曲后上网激情输出萌萌怪文书，嗨翻天际的脑电波晃得整个世界晕头转向。 电波是死宅的看家本事！将这个狗屎世界也卷进她的电波里，变成一圈圈废料吧！",
-      "popularity": 5136,
+      "popularity": 5154,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2914150/92773c236ab9a566fbd68ddb3cc08ed6412fb4af/header_schinese.jpg?t=1791513577",
       "genres": [
         "冒险",
@@ -6641,7 +6927,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "周间特惠！12 月 17 日截止",
       "description": "在冬日海边修缮一座摇摇欲坠的密教图书馆，构建世界首屈一指的 秘术书籍收藏，通晓无形之术。《司辰之书 (Book of Hours)》是一款叙事制作类角色扮演游戏，背景则设立在拥有隐世诸神与多重秘史的1930年代——你会成为何种图书管理员呢？",
-      "popularity": 4900,
+      "popularity": 4901,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1028310/header_schinese.jpg?t=1762944591",
       "genres": [
         "独立",
@@ -6677,44 +6963,42 @@
       }
     },
     {
-      "appid": 1636440,
-      "name": "SILENT HILL: Townfall",
+      "appid": 5279840,
+      "name": "哐哐拆 （SCRAPSCRAP）",
       "discount": 20,
-      "original_price": "¥ 218.00",
-      "final_price": "¥ 174.40",
-      "final_price_num": 174.4,
+      "original_price": "¥ 28.00",
+      "final_price": "¥ 22.40",
+      "final_price_num": 22.4,
       "discount_expiration": null,
       "discount_expires_at": null,
-      "discount_deadline_text": "周末特惠！剩余时间",
-      "description": "为了“让一切重回正轨”，西蒙·奥德尔重返坐落于岛屿的神秘小镇，一步步踏入充满着紧张周旋、激烈冲突与难解谜题的世界。而圣阿米莉亚的真相，也随之悄然浮现。",
-      "popularity": 4451,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1636440/0ed1cb4bc30631f95b92f7f13bb06c15d49b4afa/header.jpg?t=1792553312",
+      "discount_deadline_text": "首发优惠！12 月 15 日截止",
+      "description": "你是一台被留下来清理人类全部垃圾的孤独机器人。将垃圾逐件拆解，回收再造为工具、升级和一整支机器人助手队伍。在这款基于物理的增量游戏中，堆起所有垃圾，让地球重焕生机。支持单人游玩，也可邀请最多 2 位好友一起玩。",
+      "popularity": 4437,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1796824070",
       "genres": [
-        "动作",
-        "冒险"
+        "模拟"
       ],
       "categories": [
         "单人",
-        "Steam 成就",
-        "完全支持控制器",
-        "视角舒适度",
-        "自定义音量控制"
+        "多人",
+        "合作",
+        "在线合作",
+        "Steam 成就"
       ],
       "metacritic_score": null,
-      "release_date": "2026 年 9 月 23 日",
+      "release_date": "2026 年 12 月 1 日",
       "developers": [
-        "Screen Burn"
+        "Maison Bap"
       ],
       "publishers": [
-        "KONAMI",
-        " Annapurna Interactive"
+        "Maison Bap"
       ],
       "platforms": {
         "windows": true,
-        "mac": false,
-        "linux": false
+        "mac": true,
+        "linux": true
       },
-      "url": "https://store.steampowered.com/app/1636440",
+      "url": "https://store.steampowered.com/app/5279840",
       "top_review": {
         "text": "暂无热门评论",
         "voted_up": null,
@@ -6733,7 +7017,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "周间特惠！12 月 17 日截止",
       "description": "走进一个以斯拉夫民间传说为灵感、温馨而充满女巫气息的世界。漫步于雾气缭绕的秋日林地，建造、装饰并自定义你那座会行走的鸡脚小屋。帮助当地村民，驯服森林里的动物，在伟大的女巫芭芭雅嘎的指导下，学习温和的巫术。",
-      "popularity": 4258,
+      "popularity": 4262,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1737870/ce17418ad79981123b20880806b7393fea2d515c/header_schinese.jpg?t=1796748753",
       "genres": [
         "冒险",
@@ -6771,50 +7055,6 @@
       }
     },
     {
-      "appid": 5279840,
-      "name": "哐哐拆 （SCRAPSCRAP）",
-      "discount": 20,
-      "original_price": "¥ 28.00",
-      "final_price": "¥ 22.40",
-      "final_price_num": 22.4,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "首发优惠！12 月 15 日截止",
-      "description": "你是一台被留下来清理人类全部垃圾的孤独机器人。将垃圾逐件拆解，回收再造为工具、升级和一整支机器人助手队伍。在这款基于物理的增量游戏中，堆起所有垃圾，让地球重焕生机。支持单人游玩，也可邀请最多 2 位好友一起玩。",
-      "popularity": 4196,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1796736025",
-      "genres": [
-        "模拟"
-      ],
-      "categories": [
-        "多人",
-        "合作",
-        "在线合作",
-        "Steam 成就",
-        "完全支持控制器"
-      ],
-      "metacritic_score": null,
-      "release_date": "2026 年 12 月 1 日",
-      "developers": [
-        "Maison Bap"
-      ],
-      "publishers": [
-        "Maison Bap"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": true
-      },
-      "url": "https://store.steampowered.com/app/5279840",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
       "appid": 1267540,
       "name": "WRC 9 FIA World Rally Championship",
       "discount": 90,
@@ -6825,7 +7065,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 16 日截止",
       "description": "WRC是领先的越野模拟特许游戏。新版游戏推出了更逼真的玩法和更丰富的内容：3个新拉力赛，35个新特殊赛段，创建专属定制锦标赛，完全重新设计了发动机的声音。",
-      "popularity": 3943,
+      "popularity": 3946,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1267540/header.jpg?t=1725354407",
       "genres": [
         "竞速",
@@ -6861,52 +7101,6 @@
       }
     },
     {
-      "appid": 2524850,
-      "name": "电车炫客",
-      "discount": 25,
-      "original_price": "¥ 76.00",
-      "final_price": "¥ 57.00",
-      "final_price_num": 57.0,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "周间特惠！12 月 17 日截止",
-      "description": "驾驶电车旋转跳跃、花式炫技、磨轨滑行，在这场离经叛道的快节奏狂飙中，穿越色彩缤纷的日式反乌托邦世界。击败对手帮派，摧毁黑心的巨型企业，凭借高超技巧、极速飞驰与张扬风采，夺回属于你的轨道！",
-      "popularity": 3917,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524850/daf914bcbc69a6b953246b5a41f4dbecc619c2ed/header_schinese.jpg?t=1796316687",
-      "genres": [
-        "动作",
-        "冒险"
-      ],
-      "categories": [
-        "单人",
-        "Steam 成就",
-        "完全支持控制器",
-        "视角舒适度",
-        "自定义音量控制"
-      ],
-      "metacritic_score": 88,
-      "release_date": "2026 年 7 月 15 日",
-      "developers": [
-        "Undercoders"
-      ],
-      "publishers": [
-        "Fireshine Games",
-        "Boltray Games"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/2524850",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
       "appid": 628070,
       "name": "三國志11 with 威力加強版",
       "discount": 66,
@@ -6917,7 +7111,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "以3D空间的水墨画风格为背景的中国大陆为舞台，在「内政」中实现自由的城市开发，在「战斗」中运用战法和陷阱进行战斗。此外，威力加强版还将增加「新剧本·事件」、「决战称霸模式」、「吸收合并系统」、「研究能力系统」以及各种编辑功能等内容。",
-      "popularity": 3805,
+      "popularity": 3808,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/628070/header_schinese.jpg?t=1760588585",
       "genres": [
         "策略"
@@ -6996,55 +7190,6 @@
       }
     },
     {
-      "appid": 2975950,
-      "name": "索拉斯塔2",
-      "discount": 20,
-      "original_price": "¥ 138.00",
-      "final_price": "¥ 110.40",
-      "final_price_num": 110.4,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "周间特惠！12 月 14 日截止",
-      "description": "在这片被魔力浸染的土地上，一股由神秘人莎德温统领的黑暗势力正威胁着尼奥科斯。集结你的冒险小队，准备好在这款基于龙与地下城 SRD 5.2 版本规则的回合制战术角色扮演游戏中征服未知的险境。请记住，选择由你，命运由骰。",
-      "popularity": 3314,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2975950/154758dcb5b2de9464a46fa54b8973bca5c1522f/header.jpg?t=1796141794",
-      "genres": [
-        "冒险",
-        "独立",
-        "角色扮演",
-        "策略",
-        "抢先体验"
-      ],
-      "categories": [
-        "单人",
-        "多人",
-        "合作",
-        "在线合作",
-        "完全支持控制器"
-      ],
-      "metacritic_score": null,
-      "release_date": "2026 年 3 月 12 日",
-      "developers": [
-        "Tactical Adventures"
-      ],
-      "publishers": [
-        "Tactical Adventures",
-        "Kepler Interactive"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/2975950",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
       "appid": 3224600,
       "name": "Am I Nima",
       "discount": 10,
@@ -7053,9 +7198,9 @@
       "final_price_num": 56.7,
       "discount_expiration": null,
       "discount_expires_at": null,
-      "discount_deadline_text": "首发优惠！12 月 11 日截止",
+      "discount_deadline_text": "首发优惠！剩余时间",
       "description": "《Am I Nima》是一款心理恐怖游戏，你必须想方设法让你的母亲相信你确实是她的女儿妮玛。在脑海中组词造句，跟母亲交流并赢得她的信任。",
-      "popularity": 3299,
+      "popularity": 3376,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ec4c212665296bd88ee2cb506455d6b1ceeb2c30/header.jpg?t=1795801195",
       "genres": [
         "冒险",
@@ -7091,52 +7236,6 @@
       }
     },
     {
-      "appid": 1752080,
-      "name": "HUNGER",
-      "discount": 10,
-      "original_price": "¥ 168.00",
-      "final_price": "¥ 151.20",
-      "final_price_num": 151.2,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "首发优惠！12 月 17 日截止",
-      "description": "《HUNGER》是一款PvPvE第一人称恐怖射击与砍杀游戏，并融入角色扮演元素。在拿破仑时代的欧洲，在细菌肆虐之后，活下去！选择你的专属幸存者进行冒险、探索、搜寻、战斗并取得胜利。",
-      "popularity": 3174,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
-      "genres": [
-        "动作",
-        "角色扮演",
-        "抢先体验"
-      ],
-      "categories": [
-        "多人",
-        "玩家对战",
-        "线上玩家对战",
-        "合作",
-        "在线合作"
-      ],
-      "metacritic_score": null,
-      "release_date": "2026 年 12 月 3 日",
-      "developers": [
-        "GOOD FUN CORP"
-      ],
-      "publishers": [
-        "GOOD FUN CORP"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/1752080",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
       "appid": 3920610,
       "name": "零 ～红蝶～ REMAKE",
       "discount": 40,
@@ -7147,7 +7246,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "这一次，绝不放手—— 凄美的恐怖，幽魅羽化。",
-      "popularity": 3058,
+      "popularity": 3061,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3920610/2fc13f2592bd619b2920e682d65dafb5eeeb3773/header_schinese.jpg?t=1782174544",
       "genres": [
         "动作",
@@ -7192,7 +7291,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 16 日截止",
       "description": "在评论家及专业车手的万众瞩目下，标准设置的模拟越野赛车已改头换面！登上2021赛季的领奖台，庆祝竞赛50周年，重温传奇车种过去的精彩瞬间。《WRC》前所未有的刺激体验！快来迎接挑战吧！",
-      "popularity": 2893,
+      "popularity": 2895,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462810/header.jpg?t=1725353913",
       "genres": [
         "竞速",
@@ -7238,7 +7337,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "The show never stops in WWE 2K26! Step into CM Punk’s 2K Showcase, dominate with 400+ Superstars and Legends, and unleash chaos with all-new match types.",
-      "popularity": 2784,
+      "popularity": 2786,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717070/6e590c37107f7306ab9e42cc07d2aa92327625d1/header.jpg?t=1793220236",
       "genres": [
         "模拟",
@@ -7283,8 +7382,8 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "在《Shroom and Gloom — 菇域幽城》中收集并升级卡牌！这是一款风格独特的roguelike第一人称双牌库构筑游戏，有着成群结队的真菌敌人和数之不尽的奇妙combo！",
-      "popularity": 2545,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271280/aa3e65ddabbb9b06499cc18b8bc9f77077d4d385/header_schinese.jpg?t=1796753868",
+      "popularity": 2557,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3271280/b5bee060a323d5de474d8382bd9f7c8c737690a7/header_alt_assets_0_schinese.jpg?t=1796842359",
       "genres": [
         "冒险",
         "独立",
@@ -7328,7 +7427,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "四人联机 [ 赛博神话 ] 肉鸽！创新武器系统 + 无限道具叠加，用千奇百怪的组合杀穿众神！刀光与子弹炸裂满屏——爽！燥！永远出乎意料！",
-      "popularity": 2459,
+      "popularity": 2460,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2235200/95deed830e192b9745665516d8d50b838ad07d28/header_schinese.jpg?t=1796375170",
       "genres": [
         "动作",
@@ -7358,6 +7457,99 @@
         "linux": false
       },
       "url": "https://store.steampowered.com/app/2235200",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
+      "appid": 3215050,
+      "name": "Surviving Mars: Relaunched",
+      "discount": 50,
+      "original_price": "¥ 168.00",
+      "final_price": "¥ 84.00",
+      "final_price_num": 84.0,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "特别促销！12 月 17 日截止",
+      "description": "这款屡获殊荣的科幻城市营造游戏经过重制，现在内容更丰富，更引人入胜。在火星上殖民并坚持存活。你需要探索、建造基础设施、迎接殖民地居民并实现长期稳定。准备好了吗？火星等待着你。",
+      "popularity": 2403,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3215050/00747ea66a1f45ea0e5510ebcc9f93eebd76ad42/header_alt_assets_1_schinese.jpg?t=1796806865",
+      "genres": [
+        "模拟",
+        "策略"
+      ],
+      "categories": [
+        "单人",
+        "Steam 成就",
+        "完全支持控制器",
+        "Steam 创意工坊",
+        "视角舒适度"
+      ],
+      "metacritic_score": null,
+      "release_date": "2025 年 11 月 10 日",
+      "developers": [
+        "Haemimont Games"
+      ],
+      "publishers": [
+        "Paradox Interactive"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/3215050",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
+      "appid": 1602000,
+      "name": "酒店建筑师 Hotel Architect",
+      "discount": 30,
+      "original_price": "¥ 98.00",
+      "final_price": "¥ 68.60",
+      "final_price_num": 68.6,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "剩余时间",
+      "description": "缔造您的连锁酒店商业帝国！设计酒店，调度员工，应对宾客，招待挑剔的评论家，从家庭旅馆到豪华五星酒店，亲手书写属于您的商业传奇。从边陲小镇、风景名胜，到繁华都市，让您的酒店遍布世界上每个值得驻足的地方。现在，迈出第一步，开启您的酒店大亨人生。",
+      "popularity": 2393,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1602000/fd56ed5d1ac1f1d019a2cef2223c930639b694a2/header_schinese.jpg?t=1796630229",
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟",
+        "策略"
+      ],
+      "categories": [
+        "单人",
+        "Steam 成就",
+        "Steam 集换式卡牌",
+        "视角舒适度",
+        "可选颜色"
+      ],
+      "metacritic_score": null,
+      "release_date": "2026 年 5 月 14 日",
+      "developers": [
+        "Pathos Interactive"
+      ],
+      "publishers": [
+        "Wired Productions",
+        "Gamersky Games"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/1602000",
       "top_review": {
         "text": "暂无热门评论",
         "voted_up": null,
@@ -7410,54 +7602,6 @@
       }
     },
     {
-      "appid": 1602000,
-      "name": "酒店建筑师 Hotel Architect",
-      "discount": 30,
-      "original_price": "¥ 98.00",
-      "final_price": "¥ 68.60",
-      "final_price_num": 68.6,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "剩余时间",
-      "description": "缔造您的连锁酒店商业帝国！设计酒店，调度员工，应对宾客，招待挑剔的评论家，从家庭旅馆到豪华五星酒店，亲手书写属于您的商业传奇。从边陲小镇、风景名胜，到繁华都市，让您的酒店遍布世界上每个值得驻足的地方。现在，迈出第一步，开启您的酒店大亨人生。",
-      "popularity": 2388,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1602000/13174ff5b00b036fee5f4f1b45649fddecf645f8/header_alt_assets_10_schinese.jpg?t=1796630229",
-      "genres": [
-        "休闲",
-        "独立",
-        "模拟",
-        "策略"
-      ],
-      "categories": [
-        "单人",
-        "Steam 成就",
-        "Steam 集换式卡牌",
-        "视角舒适度",
-        "可选颜色"
-      ],
-      "metacritic_score": null,
-      "release_date": "2026 年 5 月 14 日",
-      "developers": [
-        "Pathos Interactive"
-      ],
-      "publishers": [
-        "Wired Productions",
-        "Gamersky Games"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/1602000",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
       "appid": 3132930,
       "name": "纪念碑谷 3",
       "discount": 35,
@@ -7468,7 +7612,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "Noor雀屏中选成为了神圣之光的守护者，随后踏上一场神秘的冒险之旅，在令人费解的幻象与视觉艺术谜题之后，将揭开怎样的秘密？等待你的是希望，还是幻想……",
-      "popularity": 2271,
+      "popularity": 2272,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3132930/153c36f1a117ec9d94d02c7aa6c6470c94ff348d/header_schinese.jpg?t=1775663813",
       "genres": [
         "冒险",
@@ -7515,8 +7659,8 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 16 日截止",
       "description": "一款以诅咒桌游为主题的多人合作生存恐怖游戏。一盒尘封的棋盘，一栋闹鬼的老宅。支持最多6人联机。掷出骰子，在接踵而至的恐怖中拼死求生，击败游戏主宰，赢回你的自由。",
-      "popularity": 2190,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/4cb0006c1d7922362b0a4789a5b718b8ace7a66a/header_alt_assets_0_schinese.jpg?t=1796650178",
+      "popularity": 2203,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/4cb0006c1d7922362b0a4789a5b718b8ace7a66a/header_alt_assets_0_schinese.jpg?t=1796829823",
       "genres": [
         "动作",
         "冒险",
@@ -7564,7 +7708,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 17 日截止",
       "description": "欢迎来到这个由群岛、海洋，魔法所构成的广阔世界，作为古代守护者的后裔，独自一人或与朋友一起，采集资源，建造家园，造船远航，探索未知，解锁新的技能与蓝图，消灭潜藏在阴影的生物，唤醒即将消散于世界角落的精灵。",
-      "popularity": 2126,
+      "popularity": 2132,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686630/0194294118d0ecbd7a8a95ae7c9042e46b4b54d7/header_alt_assets_7_schinese.jpg?t=1796739468",
       "genres": [
         "动作",
@@ -7603,52 +7747,6 @@
       }
     },
     {
-      "appid": 5228920,
-      "name": "Brick by Brick: Tidy Up the Small Town!",
-      "discount": 38,
-      "original_price": "¥ 33.00",
-      "final_price": "¥ 20.46",
-      "final_price_num": 20.46,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "特别促销！12 月 12 日截止",
-      "description": "Brick By Brick是一款轻松的整理游戏，可单人游玩，也可最多5人合作。收集、分类并摆放18,490块砖，重建一座迷人的小镇。解锁实用技能，看着散落的砖堆变成完整的建筑。一砖一瓦，慢慢搭建！",
-      "popularity": 2060,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/8c57f18ab6a1940b328584fe5556f4c87839e1a0/header.jpg?t=1796400799",
-      "genres": [
-        "休闲",
-        "独立",
-        "模拟"
-      ],
-      "categories": [
-        "单人",
-        "多人",
-        "合作",
-        "在线合作",
-        "Steam 成就"
-      ],
-      "metacritic_score": null,
-      "release_date": "2026 年 10 月 15 日",
-      "developers": [
-        "PaperPixel Games"
-      ],
-      "publishers": [
-        "PaperPixel Games"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/5228920",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
       "appid": 5275590,
       "name": "Dirt Town",
       "discount": 20,
@@ -7659,7 +7757,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "首发优惠！12 月 18 日截止",
       "description": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players",
-      "popularity": 1933,
+      "popularity": 2116,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
       "genres": [
         "独立",
@@ -7695,91 +7793,44 @@
       }
     },
     {
-      "appid": 1116050,
-      "name": "星际矿业 Starminer",
-      "discount": 20,
-      "original_price": "¥ 109.00",
-      "final_price": "¥ 87.20",
-      "final_price_num": 87.2,
+      "appid": 5228920,
+      "name": "Brick by Brick: Tidy Up the Small Town!",
+      "discount": 38,
+      "original_price": "¥ 33.00",
+      "final_price": "¥ 20.46",
+      "final_price_num": 20.46,
       "discount_expiration": null,
       "discount_expires_at": null,
-      "discount_deadline_text": "特别促销！12 月 17 日截止",
-      "description": "《星际矿业 Starminer》是一款融合真实物理模拟、飞船建造与工业经营的太空沙盒游戏。从小行星采矿、资源精炼到星际物流，建立完整的工业体系。依据质量、惯性与质心等物理规则，建造巨型舰船与空间站。随着工业扩张，外星威胁也将接踵而至，组建舰队与防御体系，守护你的舰队",
-      "popularity": 1908,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1116050/6938b35114855d1beff60d090c8410c0bd488392/header_schinese.jpg?t=1796294100",
+      "discount_deadline_text": "特别促销！12 月 12 日截止",
+      "description": "Brick By Brick是一款轻松的整理游戏，可单人游玩，也可最多5人合作。收集、分类并摆放18,490块砖，重建一座迷人的小镇。解锁实用技能，看着散落的砖堆变成完整的建筑。一砖一瓦，慢慢搭建！",
+      "popularity": 2073,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/8c57f18ab6a1940b328584fe5556f4c87839e1a0/header.jpg?t=1796400799",
       "genres": [
-        "动作",
+        "休闲",
         "独立",
-        "角色扮演",
-        "模拟",
-        "策略"
-      ],
-      "categories": [
-        "单人",
-        "Steam 成就",
-        "Steam 云",
-        "家庭共享"
-      ],
-      "metacritic_score": null,
-      "release_date": "2026 年 5 月 27 日",
-      "developers": [
-        "CoolAndGoodGames"
-      ],
-      "publishers": [
-        "CoolAndGoodGames"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/1116050",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
-      "appid": 3940610,
-      "name": "EA SPORTS™《Madden NFL 27》",
-      "discount": 50,
-      "original_price": "¥ 498.00",
-      "final_price": "¥ 249.00",
-      "final_price_num": 249.0,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "特别促销！12 月 17 日截止",
-      "description": "在 EA SPORTS™《Madden NFL 27》中成就假日季传奇。",
-      "popularity": 1862,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3940610/8933188ca9465728dad0828372d5126f459205c1/header_alt_assets_1.jpg?t=1796745523",
-      "genres": [
-        "模拟",
-        "体育",
-        "策略"
+        "模拟"
       ],
       "categories": [
         "单人",
         "多人",
-        "玩家对战",
-        "线上玩家对战",
-        "同屏/分屏玩家对战"
+        "合作",
+        "在线合作",
+        "Steam 成就"
       ],
       "metacritic_score": null,
-      "release_date": "2026 年 8 月 13 日",
+      "release_date": "2026 年 10 月 15 日",
       "developers": [
-        "Tiburon"
+        "PaperPixel Games"
       ],
       "publishers": [
-        "Electronic Arts"
+        "PaperPixel Games"
       ],
       "platforms": {
         "windows": true,
         "mac": false,
         "linux": false
       },
-      "url": "https://store.steampowered.com/app/3940610",
+      "url": "https://store.steampowered.com/app/5228920",
       "top_review": {
         "text": "暂无热门评论",
         "voted_up": null,
@@ -7798,7 +7849,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "首发优惠！12 月 15 日截止",
       "description": "《隐藏真探》是一款民国谍战题材的全动态真人互动影游，你将成为特工“胡杨”，亲历20世纪二十年代那段波诡云谲的民国传奇。在这个谎言与真相交织的棋局中，你能否揭开关于你自己身世的谜题，拯救你所珍视的一切？你会为了家国放弃挚爱，还是为了守护背叛信仰？破晓之前，由你拨开历史的隐藏，探寻时代的真理！",
-      "popularity": 1802,
+      "popularity": 1826,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1647220/924e72565c1a6d2fa0317f75c26c305f9dce6c01/header_schinese.jpg?t=1796268485",
       "genres": [
         "冒险",
@@ -7835,89 +7886,43 @@
       }
     },
     {
-      "appid": 3569420,
-      "name": " 链兽角斗",
-      "discount": 35,
-      "original_price": "¥ 79.00",
-      "final_price": "¥ 51.35",
-      "final_price_num": 51.35,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "特别促销！12 月 12 日截止",
-      "description": "《链兽角斗》是一款支持1–4人合作的硬核角斗士肉鸽游戏。与好友锁在一起，在混乱的角斗场中并肩作战。伤病与精神创伤会让你们吃尽苦头，也让这趟冒险笑泪交织。用锁链反击敌人，击败强大的首领，看看你们能否活着走出大角斗场！",
-      "popularity": 1672,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3569420/464abec32294ae66dab23f5166e56bd2ddcf8512/header_alt_assets_4.jpg?t=1795673752",
-      "genres": [
-        "动作"
-      ],
-      "categories": [
-        "单人",
-        "多人",
-        "合作",
-        "在线合作",
-        "同屏/分屏合作"
-      ],
-      "metacritic_score": null,
-      "release_date": "2026 年 10 月 15 日",
-      "developers": [
-        "Featherweight Games"
-      ],
-      "publishers": [
-        "Featherweight Games"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/3569420",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
-      "appid": 1733690,
-      "name": "烽沙",
+      "appid": 3693650,
+      "name": "淘淘旧货铺",
       "discount": 20,
-      "original_price": "¥ 68.00",
-      "final_price": "¥ 54.40",
-      "final_price_num": 54.4,
+      "original_price": "¥ 49.00",
+      "final_price": "¥ 39.20",
+      "final_price_num": 39.2,
       "discount_expiration": null,
       "discount_expires_at": null,
-      "discount_deadline_text": "特别促销！12 月 17 日截止",
-      "description": "《烽沙》是一款以中国古代春秋战国历史为背景的战争模拟建造游戏。修筑城防、发展产业、招揽百家门客，在乱世的古战场上建造你的城邦。融合自由建造、资源物流与战争即时战术，体验古代兵垒建设与大规模战争的完整循环。",
-      "popularity": 1356,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1733690/cff0a20e418528afd60095c15d28e27d0142dafd/header_schinese.jpg?t=1796351640",
+      "discount_deadline_text": "每日特惠！12 月 17 日截止",
+      "description": "进入轻松惬意的《淘淘旧货铺》，模拟经营属于你的复古杂货铺！在成堆的货箱中寻宝，将满载回忆的衣物、玩具与古董布置成迷人的风景。与熟客成为朋友，帮他们圆梦，把小店扩展成邻里欢聚的暖心角落！",
+      "popularity": 1494,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3693650/b486f8f2986241e4ebd087589f84eecc37cb1fe2/header_alt_assets_0.jpg?t=1796753827",
       "genres": [
-        "独立",
-        "模拟",
-        "策略",
-        "抢先体验"
+        "休闲",
+        "模拟"
       ],
       "categories": [
         "单人",
         "Steam 成就",
         "视角舒适度",
-        "自定义音量控制",
-        "可调整难度"
+        "无需应对快速反应事件",
+        "DUALSHOCK 控制器支持"
       ],
       "metacritic_score": null,
-      "release_date": "2026 年 8 月 11 日",
+      "release_date": "2026 年 5 月 18 日",
       "developers": [
-        "Digital Sky"
+        "Spellgarden Games"
       ],
       "publishers": [
-        "Digital Sky"
+        "Spellgarden Games"
       ],
       "platforms": {
         "windows": true,
-        "mac": false,
-        "linux": false
+        "mac": true,
+        "linux": true
       },
-      "url": "https://store.steampowered.com/app/1733690",
+      "url": "https://store.steampowered.com/app/3693650",
       "top_review": {
         "text": "暂无热门评论",
         "voted_up": null,
@@ -7936,7 +7941,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 16 日截止",
       "description": "《氧气列车》是一款开放世界生存建造火车游戏。你将在一片因未知原因严重缺氧的世界中醒来，从零开始自制火车，砍树、采矿、收集资源以扩展并升级你的独特列车，通过种植、钓鱼、耕作、探索、战斗等来确保在这片世界中生存，并逐步打造一个火车王国。支持最多1-16人联机协作，支持单人游玩。",
-      "popularity": 1310,
+      "popularity": 1311,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907790/5a8e9dfcb025b59bee6450136d16330252d2ac1f/header_schinese.jpg?t=1796201599",
       "genres": [
         "动作",
@@ -7974,53 +7979,6 @@
       }
     },
     {
-      "appid": 3464370,
-      "name": "萨妮羊研究室",
-      "discount": 30,
-      "original_price": "¥ 92.00",
-      "final_price": "¥ 64.40",
-      "final_price_num": 64.4,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "每日特惠！12 月 17 日截止",
-      "description": "在兽人界中苏醒的你，被迫成为研究所的实验对象，同时还需查明兽人们的隐藏目的。这间研究所真的会对人界构成威胁吗？还是说，背后隐藏着更为扑朔迷离的真相？",
-      "popularity": 1182,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3464370/ff02a1ca97bdacdfe0a93d4171380df9553f3d2a/header_schinese.jpg?t=1791446376",
-      "genres": [
-        "冒险",
-        "模拟",
-        "策略"
-      ],
-      "categories": [
-        "单人",
-        "Steam 成就",
-        "Steam 集换式卡牌",
-        "Steam 创意工坊",
-        "自定义音量控制"
-      ],
-      "metacritic_score": null,
-      "release_date": "2025 年 9 月 29 日",
-      "developers": [
-        "TALESSHOP Co., Ltd."
-      ],
-      "publishers": [
-        "Smilegate STOVE",
-        "TALESSHOP Co., Ltd."
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/3464370",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
       "appid": 5152560,
       "name": "Quadrillion Carrots",
       "discount": 15,
@@ -8031,7 +7989,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "首发优惠！12 月 17 日截止",
       "description": "🥕 在这款第一人称增量游戏中收获多到离谱的胡萝卜！从徒手采收开始，解锁工具、购买机器人。探索广阔的胡萝卜田，抓住曼德拉草，把手工劳作变成自动化采收。🤖",
-      "popularity": 1118,
+      "popularity": 1217,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152560/b4cfe907d5fa9e665105be17f433183287caedb4/header.jpg?t=1796726054",
       "genres": [
         "休闲",
@@ -8077,7 +8035,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "首发优惠！12 月 18 日截止",
       "description": "Lost Bitcoin 是一款以巨型废品场为舞台的挖掘与自动化游戏。收集废品、焚烧换取金币、购买升级，并建造一座为你赚钱的工厂。撬开箱子和保险箱，检查每一个U盘，找回你丢失的比特币钱包。",
-      "popularity": 1100,
+      "popularity": 1204,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427110/6ae17d67a62ca84579558904b4feda3d26ae5c49/header.jpg?t=1796594132",
       "genres": [
         "休闲",
@@ -8123,7 +8081,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "首发优惠！12 月 17 日截止",
       "description": "至多4人联机，满城作案！翻垃圾桶、顺零食、薅到就是赚到。沙雕物理全程整活，离谱委托接不停——只要小心被抓。今晚，当一只不讲武德的浣熊吧！",
-      "popularity": 946,
+      "popularity": 1027,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/28cbe474eba1030e8b59c9801a98f81518ecd050/header_schinese.jpg?t=1796397053",
       "genres": [
         "动作",
@@ -8170,8 +8128,8 @@
       "discount_expires_at": null,
       "discount_deadline_text": "首发优惠！12 月 17 日截止",
       "description": "一款以清末民初的上海为时代背景的社会派推理游戏。你在一台历史悬案核查终端前接手这项任务：为墙中无名遗骸重建家族谱系。翻阅泛黄的婚书、讣告与老照片，看清旧秩序崩塌之际每个人的选择与挣扎。",
-      "popularity": 761,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922070/85a55c39c81189cdc68696c2039d33da83a4719b/header_schinese.jpg?t=1796348861",
+      "popularity": 805,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922070/85a55c39c81189cdc68696c2039d33da83a4719b/header_schinese.jpg?t=1796817088",
       "genres": [
         "冒险",
         "独立"
@@ -8214,7 +8172,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "首发优惠！12 月 21 日截止",
       "description": "在这款反向种田增量游戏中，吸干你周围一切的生命。感染所有生长之物，升级你的瘟疫，让世界枯萎，直到再无活物。",
-      "popularity": 695,
+      "popularity": 791,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5138990/a2088347d4eebf4f7b0531c47b948f0343627ce0/header.jpg?t=1796674799",
       "genres": [
         "休闲",
@@ -8249,6 +8207,52 @@
       }
     },
     {
+      "appid": 2430690,
+      "name": "幸运草的约定",
+      "discount": 51,
+      "original_price": "¥ 78.00",
+      "final_price": "¥ 38.22",
+      "final_price_num": 38.22,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "特别促销！12 月 17 日截止",
+      "description": "《幸运草的约定》是由美少女游戏知名品牌Alcot社当家画师仁村有志担当原画与人物设计，并由知名剧本家濑尾顺、保住圭等人负责剧本，由当红声优桐谷华、北见六花、楠原唯领衔为本作女主角献声。 本作曾荣获萌系游戏大赏角色设计金奖，并在美少女游戏大赏中也赢取多个奖项。",
+      "popularity": 586,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2430690/header.jpg?t=1728494336",
+      "genres": [
+        "冒险",
+        "休闲"
+      ],
+      "categories": [
+        "单人",
+        "Steam 成就",
+        "Steam 集换式卡牌",
+        "Steam 云",
+        "家庭共享"
+      ],
+      "metacritic_score": null,
+      "release_date": "2023 年 8 月 18 日",
+      "developers": [
+        "ALcot"
+      ],
+      "publishers": [
+        "HIKARI FIELD",
+        "NekoNyan Ltd."
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/2430690",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
       "appid": 971690,
       "name": "Cake Bash",
       "discount": 90,
@@ -8259,7 +8263,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "特别促销！12 月 16 日截止",
       "description": "在Cake Bash中打斗角逐，成为最美味的蛋糕！这是一款疯狂的四人派对类游戏，在游戏中，机灵可爱的蛋糕互相打斗，打得对方飞屑掉渣。",
-      "popularity": 564,
+      "popularity": 565,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/971690/header.jpg?t=1752681546",
       "genres": [
         "动作",
@@ -8353,7 +8357,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "首发优惠！12 月 15 日截止",
       "description": "在这场迷人的3D合作冒险中，以一只勇敢鼠鼠的视角观察这个世界。探索取材于瑞典北部的绝美自然风光，解开各式谜题，在这片温情故事与山野美景交织的土地上，化身传递善意的小小力量。",
-      "popularity": 432,
+      "popularity": 442,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1796654875",
       "genres": [
         "冒险",
@@ -8389,6 +8393,52 @@
       }
     },
     {
+      "appid": 3989960,
+      "name": "青蛙小队🐸 / Frog Sqwad",
+      "discount": 50,
+      "original_price": "¥ 32.00",
+      "final_price": "¥ 16.00",
+      "final_price_num": 16.0,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "每日特惠！12 月 17 日截止",
+      "description": "🐸这是一款最多支持8人合作的撤离式解谜平台游戏。你可以摆荡、跳跃、把朋友弹射出去，还能一路吃吃吃，长成超大巨蛙。快和蛙蛙伙伴组队，在下水道横冲直撞，为沼泽之王的荣耀而战吧！🐸",
+      "popularity": 398,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3989960/39a5bacd6e2e88304fabe82748299c8685990927/header_schinese.jpg?t=1793170831",
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "categories": [
+        "多人",
+        "合作",
+        "在线合作",
+        "Steam 成就",
+        "完全支持控制器"
+      ],
+      "metacritic_score": null,
+      "release_date": "2026 年 6 月 11 日",
+      "developers": [
+        "Panic Stations"
+      ],
+      "publishers": [
+        "Panic Stations"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/3989960",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
       "appid": 4414620,
       "name": "Book Nook",
       "discount": 20,
@@ -8399,7 +8449,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "首发优惠！12 月 15 日截止",
       "description": "在 Book Nook 中，一步一步拼出迷你场景。摆放家具、装饰和细小道具，完成每一个温馨角落。无需压力与计时器，享受所有细节归位时的踏实感，感受每个Book Nook里蕴含的故事。",
-      "popularity": 363,
+      "popularity": 371,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414620/1110511aa5a8e7a369a617220f0d384fc3d06154/header.jpg?t=1796252262",
       "genres": [
         "休闲"
@@ -8434,87 +8484,43 @@
       }
     },
     {
-      "appid": 3891160,
-      "name": "恸哭幽光／CRYMELIGHT",
-      "discount": 20,
-      "original_price": "¥ 144.00",
-      "final_price": "¥ 115.20",
-      "final_price_num": 115.2,
+      "appid": 3734220,
+      "name": "末世神枪",
+      "discount": 10,
+      "original_price": "¥ 159.00",
+      "final_price": "¥ 143.10",
+      "final_price_num": 143.1,
       "discount_expiration": null,
       "discount_expires_at": null,
-      "discount_deadline_text": "首发优惠！12 月 15 日截止",
-      "description": "《恸哭幽光／CRYMELIGHT》是一款以死后世界为背景的rogue动作游戏，讲述少女们与自身罪孽抗争，同时为获得自由而奋力战斗的故事。",
-      "popularity": 250,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3891160/94a480b65a72e911aaff1914891be42832db28d9/header.jpg?t=1796694535",
+      "discount_deadline_text": "首发优惠！12 月 21 日截止",
+      "description": "这款类魂FPS游戏，带你步入传奇美术总监维克多·安东诺夫塑造的末日西部：这片血染黄沙的诡秘蛮荒之地。洞悉猎杀你的怪物，精打细算每一发子弹，用火药与祷文锻造独属于你的战斗风格。无论是单枪匹马还是并肩作战，向西而行吧，枪客，与这片沉沦的国度共赴终局。",
+      "popularity": 273,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/5a60319590f92352f3598879ffe10f0d98b79a36/header_schinese.jpg?t=1796838755",
       "genres": [
         "动作",
-        "独立"
+        "角色扮演"
       ],
       "categories": [
         "单人",
-        "Steam 成就",
-        "完全支持控制器",
-        "视角舒适度",
-        "自定义音量控制"
+        "多人",
+        "玩家对战",
+        "线上玩家对战",
+        "合作"
       ],
       "metacritic_score": null,
-      "release_date": "2026 年 12 月 1 日",
+      "release_date": "2026 年 12 月 7 日",
       "developers": [
-        "FURYU GAMES",
-        "Winning Entertainment Group Inc."
+        "Eschatology Entertainment"
       ],
       "publishers": [
-        "FURYU GAMES"
+        "4Divinity"
       ],
       "platforms": {
         "windows": true,
         "mac": false,
         "linux": false
       },
-      "url": "https://store.steampowered.com/app/3891160",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
-      "appid": 4996610,
-      "name": "SEVEN DAYS 未知的密室生活",
-      "discount": 10,
-      "original_price": "¥ 46.00",
-      "final_price": "¥ 41.40",
-      "final_price_num": 41.4,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "首发优惠！12 月 16 日截止",
-      "description": "《SEVEN DAYS 未知的密室生活》是一款密室悬疑解谜游戏。身为记者的你与制药千金意外被囚，被迫参与为期7天的极限监禁游戏。在幕后黑手的高压指令下，你的选择将决定两人是揭开真相成功逃脱，还是彻底崩溃于密室之中。",
-      "popularity": 241,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4996610/ffb3c556429aeed832195603c07313cbae0d4727/header_schinese.jpg?t=1796271614",
-      "genres": [
-        "角色扮演",
-        "模拟"
-      ],
-      "categories": [
-        "单人",
-        "Steam 云",
-        "家庭共享"
-      ],
-      "metacritic_score": null,
-      "release_date": "2026 年 12 月 2 日",
-      "developers": [
-        "ぽめ屋"
-      ],
-      "publishers": [
-        "akaeroCore"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/4996610",
+      "url": "https://store.steampowered.com/app/3734220",
       "top_review": {
         "text": "暂无热门评论",
         "voted_up": null,
@@ -8533,7 +8539,7 @@
       "discount_expires_at": null,
       "discount_deadline_text": "首发优惠！12 月 16 日截止",
       "description": "《磕磕绊绊圆舞曲》是一款单机动作冒险平台游戏。游戏以独特的艺术风格重新诠释七宗罪，打造出一个奇幻的死后世界，讲述纯真灵魂“华尔兹”与可爱小狗“贾姆”的冒险故事。",
-      "popularity": 226,
+      "popularity": 259,
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/5da2d250a72ea7213e07d7ba09c3dc4a20ce29a4/header_schinese.jpg?t=1796709170",
       "genres": [
         "动作",
@@ -8570,43 +8576,41 @@
       }
     },
     {
-      "appid": 3734220,
-      "name": "末世神枪",
+      "appid": 4996610,
+      "name": "SEVEN DAYS 未知的密室生活",
       "discount": 10,
-      "original_price": "¥ 159.00",
-      "final_price": "¥ 143.10",
-      "final_price_num": 143.1,
+      "original_price": "¥ 46.00",
+      "final_price": "¥ 41.40",
+      "final_price_num": 41.4,
       "discount_expiration": null,
       "discount_expires_at": null,
-      "discount_deadline_text": "首发优惠！12 月 21 日截止",
-      "description": "这款类魂FPS游戏，带你步入传奇美术总监维克多·安东诺夫塑造的末日西部：这片血染黄沙的诡秘蛮荒之地。洞悉猎杀你的怪物，精打细算每一发子弹，用火药与祷文锻造独属于你的战斗风格。无论是单枪匹马还是并肩作战，向西而行吧，枪客，与这片沉沦的国度共赴终局。",
-      "popularity": 194,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/5a60319590f92352f3598879ffe10f0d98b79a36/header_schinese.jpg?t=1796772741",
+      "discount_deadline_text": "首发优惠！12 月 16 日截止",
+      "description": "《SEVEN DAYS 未知的密室生活》是一款密室悬疑解谜游戏。身为记者的你与制药千金意外被囚，被迫参与为期7天的极限监禁游戏。在幕后黑手的高压指令下，你的选择将决定两人是揭开真相成功逃脱，还是彻底崩溃于密室之中。",
+      "popularity": 257,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4996610/ffb3c556429aeed832195603c07313cbae0d4727/header_schinese.jpg?t=1796800645",
       "genres": [
-        "动作",
-        "角色扮演"
+        "角色扮演",
+        "模拟"
       ],
       "categories": [
         "单人",
-        "多人",
-        "玩家对战",
-        "线上玩家对战",
-        "合作"
+        "Steam 云",
+        "家庭共享"
       ],
       "metacritic_score": null,
-      "release_date": "2026 年 12 月 7 日",
+      "release_date": "2026 年 12 月 2 日",
       "developers": [
-        "Eschatology Entertainment"
+        "ぽめ屋"
       ],
       "publishers": [
-        "4Divinity"
+        "akaeroCore"
       ],
       "platforms": {
         "windows": true,
         "mac": false,
         "linux": false
       },
-      "url": "https://store.steampowered.com/app/3734220",
+      "url": "https://store.steampowered.com/app/4996610",
       "top_review": {
         "text": "暂无热门评论",
         "voted_up": null,
@@ -8615,21 +8619,21 @@
       }
     },
     {
-      "appid": 4542740,
-      "name": "定海",
-      "discount": 10,
-      "original_price": "¥ 68.00",
-      "final_price": "¥ 61.20",
-      "final_price_num": 61.2,
+      "appid": 3891160,
+      "name": "恸哭幽光／CRYMELIGHT",
+      "discount": 20,
+      "original_price": "¥ 144.00",
+      "final_price": "¥ 115.20",
+      "final_price_num": 115.2,
       "discount_expiration": null,
       "discount_expires_at": null,
-      "discount_deadline_text": "首发优惠！剩余时间",
-      "description": "《定海》是一款以《山海经》与《大禹治水》传说为背景的 ARPG + Roguelike 游戏。持双武器穿梭于层层轮回之间，每一趟冒险，都将带你更深入命运的核心。重重答案，等你亲手揭开。",
-      "popularity": 168,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/88e963787a078c2693c6202d820817726ab76613/header_schinese.jpg?t=1796286124",
+      "discount_deadline_text": "首发优惠！12 月 15 日截止",
+      "description": "《恸哭幽光／CRYMELIGHT》是一款以死后世界为背景的rogue动作游戏，讲述少女们与自身罪孽抗争，同时为获得自由而奋力战斗的故事。",
+      "popularity": 255,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3891160/94a480b65a72e911aaff1914891be42832db28d9/header.jpg?t=1796694535",
       "genres": [
         "动作",
-        "角色扮演"
+        "独立"
       ],
       "categories": [
         "单人",
@@ -8639,19 +8643,20 @@
         "自定义音量控制"
       ],
       "metacritic_score": null,
-      "release_date": "2026 年 12 月 2 日",
+      "release_date": "2026 年 12 月 1 日",
       "developers": [
-        "Justdan"
+        "FURYU GAMES",
+        "Winning Entertainment Group Inc."
       ],
       "publishers": [
-        "Justdan"
+        "FURYU GAMES"
       ],
       "platforms": {
         "windows": true,
         "mac": false,
         "linux": false
       },
-      "url": "https://store.steampowered.com/app/4542740",
+      "url": "https://store.steampowered.com/app/3891160",
       "top_review": {
         "text": "暂无热门评论",
         "voted_up": null,
@@ -8670,11 +8675,10 @@
       "discount_expires_at": null,
       "discount_deadline_text": "首发优惠！12 月 16 日截止",
       "description": "Put Out The Sun 是一款合作增量游戏，工作只有一项，而且相当离谱：扑灭一颗恒星。化身四臂外星人班组登陆太阳，连吐带滋把它浇灭；挖冰、铺传送带、架炮塔，把一切统统自动化，直到最后一丝火光熄灭。支持 1-6 人。",
-      "popularity": 158,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/c7fae8e337b94a6baa5660b5c56bcd7fa675ecc6/header.jpg?t=1796506927",
+      "popularity": 175,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/c7fae8e337b94a6baa5660b5c56bcd7fa675ecc6/header.jpg?t=1796827157",
       "genres": [
-        "模拟",
-        "抢先体验"
+        "模拟"
       ],
       "categories": [
         "单人",
@@ -8684,7 +8688,7 @@
         "Steam 成就"
       ],
       "metacritic_score": null,
-      "release_date": "2026 年 12 月 2 日",
+      "release_date": "2026 年 12 月 9 日",
       "developers": [
         "BchaoStudio"
       ],
@@ -8705,147 +8709,6 @@
       }
     },
     {
-      "appid": 4139890,
-      "name": "TROLLHEIM: GNOMES",
-      "discount": 20,
-      "original_price": "¥ 88.00",
-      "final_price": "¥ 70.40",
-      "final_price_num": 70.4,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "首发优惠！12 月 21 日截止",
-      "description": "化身小小的地精，踏入古老而生机盎然的森林。在这款以北欧民间传说为灵感的PVE合作生存游戏中，收集物资、制作物品、在树冠之间建造家园，还可以探索森林，邂逅神秘的异灵。请注意，它们有的友善亲人，有的却潜藏危机。你可以独自踏上旅程，也能与好友组队同行，最多支持 8 人联机游玩。",
-      "popularity": 149,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/b80fdc41bbafc01d03602f612dcbcde71f56525b/header_alt_assets_2.jpg?t=1796685418",
-      "genres": [
-        "动作",
-        "冒险",
-        "独立",
-        "抢先体验"
-      ],
-      "categories": [
-        "单人",
-        "多人",
-        "合作",
-        "在线合作",
-        "无需应对快速反应事件"
-      ],
-      "metacritic_score": null,
-      "release_date": "2026 年 12 月 7 日",
-      "developers": [
-        "Trollheim ",
-        "Off-leash Interactive "
-      ],
-      "publishers": [
-        "Trollheim ",
-        "Fireshine Games"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/4139890",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
-      "appid": 4456110,
-      "name": "天体回收公司",
-      "discount": 20,
-      "original_price": "¥ 24.00",
-      "final_price": "¥ 19.20",
-      "final_price_num": 19.2,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "首发优惠！12 月 11 日截止",
-      "description": "开炮，见证群星陨落！这是一款主打重火力轰炸的太空挖矿游戏。你将组建舰队、升级巨炮，将巨大的行星一层层剥落粉碎。吸取海量珍稀矿物，攀升科技树，解锁更强悍的歼星武器。准备好赚取你的第一桶宇宙金了吗？",
-      "popularity": 115,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4456110/5dcd947cf907749d72da57156c613446e3893583/header_schinese.jpg?t=1796751349",
-      "genres": [
-        "休闲",
-        "模拟",
-        "策略"
-      ],
-      "categories": [
-        "单人",
-        "Steam 成就",
-        "可以仅用鼠标",
-        "可以仅用触控",
-        "Steam 云"
-      ],
-      "metacritic_score": null,
-      "release_date": "2026 年 12 月 4 日",
-      "developers": [
-        "WiseMonkeES"
-      ],
-      "publishers": [
-        "Rogue Duck Interactive",
-        "Gamersky Games"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": true
-      },
-      "url": "https://store.steampowered.com/app/4456110",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
-      "appid": 5135870,
-      "name": "胡来！文字麻将",
-      "discount": 30,
-      "original_price": "¥ 21.00",
-      "final_price": "¥ 14.70",
-      "final_price_num": 14.7,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "首发优惠！12 月 16 日截止",
-      "description": "今天这桌不讲牌理，专讲胡话！老板、前任、皇帝、丧尸……什么字都可能被你摸上手。吃牌、弃牌、凑词、组句，把一手毫不相干的字强行编成一出大戏：前任突然称帝，老板半夜私奔，丧尸开始上班——越离谱，越想胡！别问有没有道理，能把胡说八道说圆了，就是本事。",
-      "popularity": 103,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135870/24669a98582f86cfc65d1c5dc52c34cad5e0f062/header_schinese.jpg?t=1796277775",
-      "genres": [
-        "休闲",
-        "独立",
-        "策略"
-      ],
-      "categories": [
-        "多人",
-        "玩家对战",
-        "线上玩家对战",
-        "家庭共享"
-      ],
-      "metacritic_score": null,
-      "release_date": "2026 年 12 月 2 日",
-      "developers": [
-        "探岛工作室"
-      ],
-      "publishers": [
-        "探岛工作室"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": true,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/5135870",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
       "appid": 2659460,
       "name": "Blood of Rome",
       "discount": 10,
@@ -8856,8 +8719,8 @@
       "discount_expires_at": null,
       "discount_deadline_text": "首发优惠！12 月 22 日截止",
       "description": "率领罗马军团，杀穿汹涌的敌军狂潮。在这款类幸存者游戏中，每次升级都会为你的队伍增添一名新士兵。进化部队，强化将军，打造一支势不可挡的大军。为罗马而征服。",
-      "popularity": 0,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/0800d4eae4fff319e49940c3dc4f943f8f47df1e/header.jpg?t=1796723620",
+      "popularity": 163,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/0800d4eae4fff319e49940c3dc4f943f8f47df1e/header.jpg?t=1796836767",
       "genres": [
         "动作",
         "独立",
@@ -8893,6 +8756,98 @@
       }
     },
     {
+      "appid": 3419080,
+      "name": "绿意新生",
+      "discount": 10,
+      "original_price": "¥ 52.00",
+      "final_price": "¥ 46.80",
+      "final_price_num": 46.8,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "首发优惠！12 月 19 日截止",
+      "description": "绿意新生是一款温馨的模拟游戏，讲述如何治愈世界。您将恢复栖息地，与自然之灵成为朋友，让荒地重焕生机。重塑一切，打造属于您的天堂。您能否将这个被遗弃的世界再次变成一个温馨的家？",
+      "popularity": 106,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419080/30aa9757d057149bc708ec14a66f819e4e478c0f/header_schinese.jpg?t=1796820785",
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "categories": [
+        "单人",
+        "Steam 成就",
+        "自定义音量控制",
+        "无需应对快速反应事件",
+        "家庭共享"
+      ],
+      "metacritic_score": null,
+      "release_date": "2026 年 12 月 5 日",
+      "developers": [
+        "Positive Impact Games"
+      ],
+      "publishers": [
+        "ByteRockers' Games",
+        "Gamirror Games"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/3419080",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
+      "appid": 5135870,
+      "name": "胡来！文字麻将",
+      "discount": 30,
+      "original_price": "¥ 21.00",
+      "final_price": "¥ 14.70",
+      "final_price_num": 14.7,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "首发优惠！12 月 16 日截止",
+      "description": "今天这桌不讲牌理，专讲胡话！老板、前任、皇帝、丧尸……什么字都可能被你摸上手。吃牌、弃牌、凑词、组句，把一手毫不相干的字强行编成一出大戏：前任突然称帝，老板半夜私奔，丧尸开始上班——越离谱，越想胡！别问有没有道理，能把胡说八道说圆了，就是本事。",
+      "popularity": 105,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135870/24669a98582f86cfc65d1c5dc52c34cad5e0f062/header_schinese.jpg?t=1796277775",
+      "genres": [
+        "休闲",
+        "独立",
+        "策略"
+      ],
+      "categories": [
+        "多人",
+        "玩家对战",
+        "线上玩家对战",
+        "家庭共享"
+      ],
+      "metacritic_score": null,
+      "release_date": "2026 年 12 月 2 日",
+      "developers": [
+        "探岛工作室"
+      ],
+      "publishers": [
+        "探岛工作室"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/5135870",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
       "appid": 5117550,
       "name": "Fart Together",
       "discount": 15,
@@ -8904,7 +8859,7 @@
       "discount_deadline_text": "首发优惠！12 月 21 日截止",
       "description": "Fart Together 是一款基于物理的合作闯关游戏：和朋友们共乘一艘橡皮艇，用放屁的力量掌控方向。在经典模式中，2–4人合作突破障碍，或在最多支持16名玩家的团队竞速中与其他队伍一较高下。",
       "popularity": 0,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/c66187f3c4e60f8b6337bac7a0e35fe4a53c57a0/header.jpg?t=1796671052",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/c66187f3c4e60f8b6337bac7a0e35fe4a53c57a0/header.jpg?t=1796814564",
       "genres": [
         "动作",
         "冒险",
@@ -8933,6 +8888,54 @@
         "linux": false
       },
       "url": "https://store.steampowered.com/app/5117550",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
+      "appid": 5167550,
+      "name": "MAR: Millions Are Rising",
+      "discount": 15,
+      "original_price": "¥ 28.00",
+      "final_price": "¥ 23.80",
+      "final_price_num": 23.8,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "首发优惠！12 月 23 日截止",
+      "description": "数百万只怪物正从洞穴中逃出。在这款增量式塔防游戏中，用独特的防御塔、坦克、核弹和深度升级构筑武器库，阻止它们。",
+      "popularity": 0,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5167550/b85de99b473a45766735eafe94d181434c57bc5d/header.jpg?t=1796821134",
+      "genres": [
+        "动作",
+        "休闲",
+        "独立",
+        "模拟",
+        "策略"
+      ],
+      "categories": [
+        "单人",
+        "Steam 成就",
+        "视角舒适度",
+        "自定义音量控制",
+        "可调整难度"
+      ],
+      "metacritic_score": null,
+      "release_date": "2026 年 12 月 9 日",
+      "developers": [
+        "Samharia Studios"
+      ],
+      "publishers": [
+        "Samharia Studios"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": true,
+        "linux": true
+      },
+      "url": "https://store.steampowered.com/app/5167550",
       "top_review": {
         "text": "暂无热门评论",
         "voted_up": null,
@@ -9031,131 +9034,43 @@
       }
     },
     {
-      "appid": 5541730,
-      "name": "Night Lab",
-      "discount": 15,
-      "original_price": "¥ 35.00",
-      "final_price": "¥ 29.75",
-      "final_price_num": 29.75,
+      "appid": 3418870,
+      "name": "忍者棒球 LEAGUE-MAN Bases Loaded",
+      "discount": 10,
+      "original_price": "¥ 108.00",
+      "final_price": "¥ 97.20",
+      "final_price_num": 97.2,
       "discount_expiration": null,
       "discount_expires_at": null,
-      "discount_deadline_text": "首发优惠！剩余时间",
-      "description": "亲手打理医院的夜班实验室。打开每个样本胶囊，给试管贴标签，启动离心机，每份结果都核对过再盖章。添置仪器和桌面摆件，粉刷墙壁，或者叫上朋友一起值班。",
+      "discount_deadline_text": "首发优惠！12 月 23 日截止",
+      "description": "投球、挥棒、大乱斗！结合棒球与格斗的90年代传奇街机横向卷轴动作游戏HD重制复刻！ 追加新角色、新模式、新关卡与新BGM，更支持最多4人多人游玩！",
       "popularity": 0,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5541730/7ac814f088d83d63f00cd37312b128474720c582/header.jpg?t=1796325014",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3418870/ff9e0cc4f0d5a0eb5a657b83fc2b7ab40da8b29e/header_schinese.jpg?t=1796828476",
       "genres": [
-        "模拟"
+        "动作"
       ],
       "categories": [
         "单人",
         "多人",
         "合作",
-        "在线合作",
-        "Steam 成就"
+        "同屏/分屏合作",
+        "同屏/分屏"
       ],
       "metacritic_score": null,
-      "release_date": "2026 年 12 月 2 日",
+      "release_date": "2026 年 12 月 9 日",
       "developers": [
-        "Skymonq"
+        "CITY CONNECTION",
+        "IREM SOFTWARE ENGINEERING INC."
       ],
       "publishers": [
-        "Skymonq"
+        "CITY CONNECTION"
       ],
       "platforms": {
         "windows": true,
         "mac": false,
         "linux": false
       },
-      "url": "https://store.steampowered.com/app/5541730",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
-      "appid": 3419080,
-      "name": "绿意新生",
-      "discount": 10,
-      "original_price": "¥ 52.00",
-      "final_price": "¥ 46.80",
-      "final_price_num": 46.8,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "首发优惠！12 月 19 日截止",
-      "description": "绿意新生是一款温馨的模拟游戏，讲述如何治愈世界。您将恢复栖息地，与自然之灵成为朋友，让荒地重焕生机。重塑一切，打造属于您的天堂。您能否将这个被遗弃的世界再次变成一个温馨的家？",
-      "popularity": 0,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419080/30aa9757d057149bc708ec14a66f819e4e478c0f/header_schinese.jpg?t=1796535668",
-      "genres": [
-        "休闲",
-        "独立",
-        "模拟"
-      ],
-      "categories": [
-        "单人",
-        "Steam 成就",
-        "自定义音量控制",
-        "无需应对快速反应事件",
-        "家庭共享"
-      ],
-      "metacritic_score": null,
-      "release_date": "2026 年 12 月 5 日",
-      "developers": [
-        "Positive Impact Games"
-      ],
-      "publishers": [
-        "ByteRockers' Games",
-        "Gamirror Games"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/3419080",
-      "top_review": {
-        "text": "暂无热门评论",
-        "voted_up": null,
-        "votes_up": 0,
-        "weighted_vote_score": "0"
-      }
-    },
-    {
-      "appid": 3859630,
-      "name": "METAL GEAR SOLID: MASTER COLLECTION Vol.2",
-      "discount": 20,
-      "original_price": "¥ 275.00",
-      "final_price": "¥ 220.00",
-      "final_price_num": 220.0,
-      "discount_expiration": null,
-      "discount_expires_at": null,
-      "discount_deadline_text": "周末特惠！剩余时间",
-      "description": "集结系列大成的合辑第二弹登场。 除「Metal Gear Solid 4: Guns of the Patriots」和「Metal Gear Solid: Peace Walker (HD Collection version)」外，特典还收录「Metal Gear: Ghost Babel」与数字版原声音乐。",
-      "popularity": 0,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3859630/31d5f5ef4a143bf915429e307f37cab6e2939678/header.jpg?t=1787837610",
-      "genres": [
-        "动作",
-        "冒险"
-      ],
-      "categories": [
-        "单人",
-        "家庭共享"
-      ],
-      "metacritic_score": null,
-      "release_date": "2026 年 8 月 27 日",
-      "developers": [
-        "KONAMI"
-      ],
-      "publishers": [
-        "KONAMI"
-      ],
-      "platforms": {
-        "windows": true,
-        "mac": false,
-        "linux": false
-      },
-      "url": "https://store.steampowered.com/app/3859630",
+      "url": "https://store.steampowered.com/app/3418870",
       "top_review": {
         "text": "暂无热门评论",
         "voted_up": null,
@@ -9175,7 +9090,7 @@
       "discount_deadline_text": "首发优惠！12 月 20 日截止",
       "description": "一款第一人称增量清洁游戏。你是一只哥布林，手里只有一个盘子，面前是五十万个盘子堆成的山。洗盘子赚金币，在炉灶花掉金币，直到魔法替你洗碗。",
       "popularity": 0,
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524610/72086d8390dbf9dcbc314f522452a963f53003a1/header.jpg?t=1796595618",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524610/1236d8c0afc41acddf062580ef2f9e6baa767d6d/header.jpg?t=1796832243",
       "genres": [
         "休闲",
         "模拟"
@@ -9201,6 +9116,51 @@
         "linux": false
       },
       "url": "https://store.steampowered.com/app/5524610",
+      "top_review": {
+        "text": "暂无热门评论",
+        "voted_up": null,
+        "votes_up": 0,
+        "weighted_vote_score": "0"
+      }
+    },
+    {
+      "appid": 2097940,
+      "name": "Theatre of War: Rearmed",
+      "discount": 20,
+      "original_price": "¥ 48.00",
+      "final_price": "¥ 38.40",
+      "final_price_num": 38.4,
+      "discount_expiration": null,
+      "discount_expires_at": null,
+      "discount_deadline_text": "首发优惠！12 月 23 日截止",
+      "description": "在《战区》系列完整作品中，指挥二战实时战斗——该系列现已整合至最新版本的游戏引擎。体验战术战斗、逼真的弹道模拟以及超过100个任务，并针对现代系统进行了优化。",
+      "popularity": 0,
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097940/b885b2dbdb7aada73403ed3700ebd5ba97d171f9/header.jpg?t=1796841025",
+      "genres": [
+        "策略"
+      ],
+      "categories": [
+        "单人",
+        "多人",
+        "玩家对战",
+        "线上玩家对战",
+        "局域网玩家对战"
+      ],
+      "metacritic_score": null,
+      "release_date": "2026 年 12 月 9 日",
+      "developers": [
+        "Sergey Solomanichev",
+        "Fulqrum Publishing"
+      ],
+      "publishers": [
+        "Fulqrum Publishing"
+      ],
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "url": "https://store.steampowered.com/app/2097940",
       "top_review": {
         "text": "暂无热门评论",
         "voted_up": null,
